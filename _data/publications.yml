@@ -15,6 +15,16 @@
 #   awards:   optional list of {text, url, source}; each item is shown in bold on its own line
 #             under the paper, with the url as a small "source" link next to it (url/source optional).
 
+- title: "Learning while scheduling jobs under context-dependent service rates: an anytime rate-optimal algorithm"
+  authors: "Seoungbin Bae, Dabeen Lee*"
+  year: 2026
+  type: preprint
+  venue: arXiv
+  detail: October 2026
+  links:
+    - label: arXiv
+      url: "https://arxiv.org/abs/2610.06006"
+
 - title: "Rate-optimal algorithm for adversarial linear CMDPs"
   authors: "Kihyun Yu, Honghao Wei, Dabeen Lee*"
   year: 2026
