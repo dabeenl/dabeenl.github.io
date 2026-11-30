@@ -1,19 +1,23 @@
-# The homepage shows the first six items and groups the rest under Earlier news.
+# Keep the newest items first.
+- label: November 2026 · Talks
+  text: "I spoke about constrained online learning at GIST and logistic bandits at KSIAM. At Yonsei University and the Korean AI Association’s fall conference, I presented our work on scheduling jobs with context-dependent service rates."
+- label: October 2026 · Research center
+  text: "SNU’s [Center for Foundations of Mathematical Algorithms and Security](https://fomas.kr/en/notices/2026-10-26-opening-ceremony-of-fomas-ehoi/) held its opening ceremony on October 26. I am a co-PI on the [2026–2033 research grant](/projects/#science-research-center) from the National Research Foundation of Korea."
 - label: October 2026 · Group
   text: "[Jaehyun Woo](/group/#member-jaehyun-woo) joined the lab as a Ph.D. student in Mathematical Sciences at Seoul National University."
 - label: October 2026 · Preprints
-  text: "We posted three preprints on [learning to schedule jobs with unknown service rates](https://arxiv.org/abs/2610.06006), [adversarial linear CMDPs](https://arxiv.org/abs/2610.00927), and [counterfactual fairness in logistic bandits](https://arxiv.org/abs/2610.01377)."
-- label: NeurIPS 2026
-  text: "Our three accepted papers study [rate-optimal queue length regret](https://arxiv.org/abs/2606.09668), [strong duality in average-reward CMDPs](https://arxiv.org/abs/2605.11586), and [logistic bandits without context diversity assumptions](https://arxiv.org/abs/2604.22161)."
-- label: CDC 2026
-  text: "Our [paper on learning linear mixture CMDPs with adversarial rewards](https://arxiv.org/abs/2603.27884) is on the [December 17 program](https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_4.html)."
-- label: ICML 2026
-  text: "My paper with Seoungbin Bae, [Neural logistic bandits](https://proceedings.mlr.press/v306/bae26a.html), appeared in the ICML proceedings."
-- label: 2026 · Research grant
-  text: "I am a co-PI of the [Center for Foundations of Mathematical Algorithms and Security](/projects/#science-research-center), funded by the National Research Foundation of Korea for 2026–2033."
-- label: June 2026
-  text: "Our preprint on [constrained online convex optimization without Slater’s condition](https://arxiv.org/abs/2606.31480) is available on arXiv."
-- label: ICLR 2026
-  text: "Our two ICLR papers establish [regret bounds for contextual queueing bandits](https://arxiv.org/abs/2601.19300) and develop a [primal-dual method for constrained reinforcement learning with adversarial losses](https://openreview.net/forum?id=baP3Dw7bWO)."
-- label: RLC 2025
-  text: "Our paper on [regret bounds for safe reinforcement learning](https://rlj.cs.umass.edu/2025/papers/Paper41.html) appeared in the Reinforcement Learning Journal."
+  text: "We posted three preprints on [scheduling jobs with context-dependent service rates](https://arxiv.org/abs/2610.06006), [adversarial linear CMDPs](https://arxiv.org/abs/2610.00927), and [counterfactual fairness in causal logistic bandits](https://arxiv.org/abs/2610.01377)."
+- label: September 2026 · NeurIPS
+  text: "NeurIPS accepted our papers on [rate-optimal queue length regret](https://neurips.cc/virtual/2026/poster/151449), [strong duality in average-reward constrained Markov decision processes](https://neurips.cc/virtual/2026/poster/151237), and [logistic bandits without context diversity assumptions](https://neurips.cc/virtual/2026/poster/152383)."
+- label: July 2026 · IEEE CDC
+  text: "IEEE CDC accepted our [paper on learning linear mixture CMDPs with adversarial rewards](https://arxiv.org/abs/2603.27884). It is on the [December 17 program](https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_4.html#thbt2_01)."
+- label: July 2026 · ICML
+  text: "My paper with Seoungbin Bae, [Neural Logistic Bandits](https://proceedings.mlr.press/v306/bae26a.html), appeared in the ICML proceedings."
+- label: June 2026 · Preprint
+  text: "Kihyun Yu, Junehee Lee, and I posted a preprint on [constrained online convex optimization without Slater’s condition](https://arxiv.org/abs/2606.31480)."
+- label: May 2026 · Workshop
+  text: "I co-organized the first [KIAS Mathematical Optimization Workshop](https://www.math.snu.ac.kr/bbs/board.php?bo_table=Math_News&wr_id=2000) in Seoul."
+- label: April 2026 · ICLR
+  text: "Our ICLR papers establish [queue length regret bounds for contextual queueing bandits](https://proceedings.iclr.cc/paper_files/paper/2026/hash/f95c8211a53b82de1f6750b8eb270dc2-Abstract-Conference.html) and develop a [primal–dual policy optimization method for linear CMDPs with adversarial losses](https://proceedings.iclr.cc/paper_files/paper/2026/hash/51f547584cd1fcb87114ea022822a60d-Abstract-Conference.html)."
+- label: August 2025 · RLC
+  text: "Our [paper on regret bounds for safe reinforcement learning](https://rlj.org/papers/yu2025improved) appeared in the Reinforcement Learning Journal and was presented at RLC in Edmonton."

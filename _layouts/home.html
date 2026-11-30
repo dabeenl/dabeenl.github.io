@@ -52,18 +52,12 @@ layout: default
     </div>
   </section>
   {% if site.data.news.size > 0 %}
-  <section class="home-section home-news" aria-labelledby="news">
+  <div class="home-section home-news">
     <div class="home-heading"><h2 id="news">News</h2></div>
-    {% assign latest_news = site.data.news | slice: 0, 6 %}
-    {% include news-list.html items=latest_news %}
-    {% if site.data.news.size > 6 %}
-    <details class="earlier-news">
-      <summary>Earlier news</summary>
-      {% assign earlier_news = site.data.news | slice: 6, site.data.news.size %}
-      {% include news-list.html items=earlier_news %}
-    </details>
-    {% endif %}
-  </section>
+    <section class="news-scroll" aria-labelledby="news" tabindex="0">
+      {% include news-list.html items=site.data.news %}
+    </section>
+  </div>
   {% endif %}
 </div>
 

@@ -1,0 +1,21 @@
+/* Loaded on screen when the system or the reader selects dark mode. */
+:root {
+  color-scheme: dark;
+  --paper: #101B2A;
+  --header: rgba(16, 27, 42, .96);
+  --surface: #172638;
+  --surface-2: #1D2D41;
+  --ink: #ECF1F6;
+  --muted: #B3C2D3;
+  --rule: #3C4D60;
+  --accent: #A1CAFF;
+  --accent-dark: #C6DFFF;
+  --accent-tint: #253B54;
+  --accent-line: #7087A4;
+}
+
+.site-logo { filter: brightness(0) invert(.92); }
+.profile-actions .profile-publications,
+.btn-link:hover,
+.tag-pi { color: var(--paper); }
+.tag-ongoing, .tag-role { border-color: var(--accent-line); }

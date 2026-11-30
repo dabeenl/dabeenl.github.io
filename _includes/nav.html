@@ -5,6 +5,13 @@
       {% for item in site.nav %}{% if item.url == page.url or page.layout == 'course' and item.url == '/teaching/' %}<a class="active" aria-current="page" href="{{ item.url | relative_url }}">{{ item.title }}</a>{% else %}<a href="{{ item.url | relative_url }}">{{ item.title }}</a>{% endif %}
       {% endfor %}
     </nav>
+    <span class="theme-control">
+      <select id="site-theme" aria-label="Theme" title="Choose theme">
+        <option value="auto">Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+      </select>
+    </span>
   </div>
 </header>
 <script>

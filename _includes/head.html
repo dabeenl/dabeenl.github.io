@@ -29,3 +29,44 @@
 {% if page.url == '/projects/' %}
 <link rel="stylesheet" href="{{ '/assets/css/projects.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 {% endif %}
+<link id="dark-theme" rel="stylesheet" href="{{ '/assets/css/dark.css' | relative_url }}?v={{ site.time | date: '%s' }}" media="screen and (prefers-color-scheme: dark)">
+<script>
+(function () {
+  var key = 'dabeen-theme';
+  var sheet = document.getElementById('dark-theme');
+  var automatic = sheet.media;
+
+  function readPreference() {
+    try { return localStorage.getItem(key); } catch (error) { return null; }
+  }
+
+  function apply(value) {
+    var mode = value === 'light' || value === 'dark' ? value : 'auto';
+    sheet.media = mode === 'auto' ? automatic : mode === 'dark' ? 'screen' : 'not all';
+    var control = document.getElementById('site-theme');
+    if (control) control.value = mode;
+    return mode;
+  }
+
+  var initial = apply(readPreference());
+  document.addEventListener('DOMContentLoaded', function () {
+    var control = document.getElementById('site-theme');
+    if (!control) return;
+    control.value = initial;
+    control.addEventListener('change', function () {
+      var mode = apply(control.value);
+      try {
+        if (mode === 'auto') localStorage.removeItem(key);
+        else localStorage.setItem(key, mode);
+      } catch (error) { /* The choice still applies on this page. */ }
+    });
+    control.parentElement.setAttribute('data-ready', '');
+    window.addEventListener('storage', function (event) {
+      if (event.key === key || event.key === null) apply(readPreference());
+    });
+    window.addEventListener('pageshow', function (event) {
+      if (event.persisted) apply(readPreference());
+    });
+  });
+})();
+</script>
