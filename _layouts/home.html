@@ -54,9 +54,13 @@ layout: default
   {% if site.data.news.size > 0 %}
   <div class="home-section home-news">
     <div class="home-heading"><h2 id="news">News</h2></div>
-    <section class="news-scroll" aria-labelledby="news" tabindex="0">
-      {% include news-list.html items=site.data.news %}
-    </section>
+    <div class="news-panel">
+      <section class="news-scroll" id="news-items" aria-labelledby="news" tabindex="0">
+        {% include news-list.html items=site.data.news %}
+      </section>
+      <input type="range" class="news-position" aria-label="News scroll position" aria-controls="news-items" aria-orientation="vertical" min="0" max="100" value="0" hidden>
+    </div>
+    <script defer src="{{ '/assets/js/news-scroll.js' | relative_url }}"></script>
   </div>
   {% endif %}
 </div>
