@@ -33,7 +33,7 @@ themes:
 : Assistant Professor, [Department of Industrial and Systems Engineering](https://ie.kaist.ac.kr)
 
 Institute for Basic Science (IBS) <span class="bio-years">2019–2022</span>
-: Postdoctoral researcher, [Discrete Mathematics Group](https://dimag.ibs.re.kr/). I completed my alternative military service with [Sang-il Oum](https://dimag.ibs.re.kr/home/sangil/) and held an [IBS Young Scientist Fellowship](https://www.ibs.re.kr/ysf/) from 2021 to 2022.
+: Postdoctoral researcher, [Discrete Mathematics Group](https://dimag.ibs.re.kr/). I completed my alternative military service at IBS and held an [IBS Young Scientist Fellowship](https://www.ibs.re.kr/ysf/) from 2021 to 2022.
 
 </section>
 

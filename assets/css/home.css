@@ -8,17 +8,17 @@
 }
 
 .profile-summary h1 {
-  font-size: clamp(3.5rem, 6.8vw, 5.5rem);
+  font-size: clamp(2.25rem, 1.75rem + 2vw, 3rem);
   font-weight: 400;
-  line-height: 0.99;
-  letter-spacing: -0.045em;
+  line-height: 1.08;
+  letter-spacing: -.025em;
 }
 
 .profile-position {
   max-width: 32rem;
   margin: 1.05rem 0 0;
   color: var(--accent-dark);
-  font-size: clamp(1.05rem, 1.5vw, 1.3rem);
+  font-size: clamp(1rem, .95rem + .3vw, 1.0625rem);
   font-weight: 600;
   line-height: 1.35;
 }
@@ -26,7 +26,7 @@
 .profile-lead {
   max-width: 35rem;
   margin: 1.55rem 0 0;
-  font-size: clamp(1.12rem, 1.65vw, 1.38rem);
+  font-size: clamp(1rem, .94rem + .4vw, 1.125rem);
   line-height: 1.5;
 }
 
@@ -45,7 +45,7 @@
   display: inline-flex;
   align-items: center;
   min-height: 2.75rem;
-  font-size: 1.02rem;
+  font-size: 1rem;
   font-weight: 600;
 }
 
@@ -65,7 +65,6 @@
 
 .profile-cv,
 .home-heading a,
-.bio-box a,
 .home-affiliations a,
 .home-updates a {
   text-decoration-thickness: 1px;
@@ -107,14 +106,14 @@
   border: 1px solid var(--rule);
   border-radius: .4rem;
 }
-.bio-box h2 { font-size: clamp(1.85rem, 3vw, 2.35rem); }
+.bio-box a:any-link { color: inherit; text-decoration: none; }
 .bio-columns {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.5rem clamp(2rem, 6vw, 5rem);
   margin-top: 1.15rem;
 }
-.bio-columns h3 { font-size: 1.35rem; color: var(--accent-dark); }
+.bio-columns h3 { font-size: 1.1875rem; color: var(--accent-dark); }
 .bio-columns dl { margin: .7rem 0 0; }
 .bio-columns dt { font-weight: 600; }
 .bio-columns dt:not(:first-child) { margin-top: .85rem; }
@@ -145,7 +144,6 @@
 }
 
 .home-heading h2 {
-  font-size: clamp(2rem, 3.4vw, 2.8rem);
   font-weight: 400;
   line-height: 1.08;
   letter-spacing: -0.025em;
@@ -159,7 +157,7 @@
 .research-question {
   max-width: 50rem;
   margin: 0 0 1.7rem;
-  font-size: 1.1rem;
+  font-size: 1rem;
   line-height: 1.5;
 }
 
@@ -179,7 +177,7 @@
 
 .research-theme h3 {
   margin: 1rem 0 0.5rem;
-  font-size: clamp(1.4rem, 2vw, 1.65rem);
+  font-size: clamp(1.125rem, 1rem + .55vw, 1.3125rem);
   line-height: 1.12;
 }
 
@@ -229,7 +227,7 @@
 }
 
 .home-affiliations { padding-bottom: 0; }
-.home-affiliations h3 { margin-bottom: 0.65rem; font-size: 1.45rem; }
+.home-affiliations h3 { margin-bottom: 0.65rem; font-size: 1.25rem; }
 .home-affiliations li { font-size: 1rem; line-height: 1.5; }
 .home-affiliations li + li { margin-top: 0.5rem; }
 .home-affiliations ul + h3,
@@ -244,7 +242,6 @@
 
 @media (max-width: 42rem) {
   .profile-intro { grid-template-columns: 1fr; gap: 1.65rem; padding-top: 0; }
-  .profile-summary h1 { font-size: clamp(3.25rem, 10vw, 4.5rem); }
   .profile-position { margin-top: 0.75rem; }
   .profile-lead { margin-top: 1rem; }
   .profile-actions { margin-top: 1.1rem; }

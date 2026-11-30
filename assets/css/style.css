@@ -22,7 +22,7 @@ body {
   background: var(--paper);
   color: var(--ink);
   font-family: var(--font-body);
-  font-size: 17px;
+  font-size: 1rem;
   line-height: 1.55;
 }
 a { color: var(--accent); text-underline-offset: .17em; }
@@ -45,8 +45,8 @@ h1, h2, h3 {
   margin: 0;
   letter-spacing: -0.005em;
 }
-h1 { font-size: clamp(2.75rem, 5vw, 4rem); line-height: 1.05; letter-spacing: -.025em; }
-h2 { font-size: 27px; }
+h1 { font-size: clamp(2rem, 1.6rem + 1.5vw, 2.625rem); line-height: 1.05; letter-spacing: -.025em; }
+h2 { font-size: clamp(1.375rem, 1.23rem + .65vw, 1.625rem); }
 p { margin: 0 0 1em; }
 .muted { color: var(--muted); }
 [hidden] { display: none !important; }
@@ -80,7 +80,7 @@ html { scroll-padding-top: 96px; }
   align-items: center;
   gap: 10px;
   font-family: var(--font-display);
-  font-size: 24px;
+  font-size: 1.3125rem;
   color: var(--ink);
   text-decoration: none;
 }
@@ -108,7 +108,7 @@ html { scroll-padding-top: 96px; }
   gap: 20px 32px;
   margin-bottom: 32px;
 }
-.lead { font-size: 19px; line-height: 1.45; max-width: 820px; margin: 10px 0 0; }
+.lead { font-size: 1.0625rem; line-height: 1.45; max-width: 820px; margin: 10px 0 0; }
 .section-links {
   display: flex;
   flex-wrap: wrap;
@@ -256,7 +256,7 @@ a.alumni-name:hover { color: var(--accent); }
 .crumbs a { font-weight: 600; text-decoration: none; }
 .course-hero { display: flex; gap: 36px; align-items: center; justify-content: space-between; padding: 28px 32px; margin-bottom: 36px; background: var(--surface); border: 1px solid var(--rule); border-radius: 16px; box-shadow: 0 1px 2px rgba(28, 28, 33, 0.04); }
 .course-hero-text { min-width: 0; }
-.course-hero h1 { font-size: 36px; line-height: 1.15; }
+.course-hero h1 { font-size: clamp(1.625rem, 1.4rem + 1vw, 2rem); line-height: 1.15; }
 .course-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
 .course-schedule { margin: 10px 0 0; font-size: 17px; }
 .course-hero-fig { width: 270px; flex-shrink: 0; overflow: hidden; border: 1px solid var(--rule); border-radius: 12px; }
@@ -268,7 +268,7 @@ a.alumni-name:hover { color: var(--accent); }
 .info-item ul { margin: 8px 0 0; padding-left: 18px; font-size: 14px; line-height: 1.45; }
 .info-item li + li { margin-top: 6px; }
 .info-item u { text-decoration: none; font-style: italic; }
-.course-desc p { font-size: 17px; line-height: 1.6; }
+.course-desc p { font-size: 1rem; line-height: 1.6; }
 .course-main h2 { margin: 40px 0 8px; padding-bottom: 10px; border-bottom: 1px solid var(--rule); }
 .course-main ol, .course-main ul, .course-main dl { margin: 12px 0 0; padding-left: 22px; line-height: 1.5; }
 .course-main li + li { margin-top: 6px; }
@@ -291,12 +291,10 @@ a.alumni-name:hover { color: var(--accent); }
   .callout-side { width: auto; padding-left: 0; border-left: 0; padding-top: 16px; border-top: 1px solid var(--accent-line); }
 }
 @media (max-width: 640px) {
-  body { font-size: 16px; }
-  h1 { font-size: 2.5rem; }
   .container { padding-left: 20px; padding-right: 20px; }
   .page { padding: 32px 20px 40px; }
   .header-inner { min-height: 0; gap: 2px 24px; padding-top: 10px; padding-bottom: 0; }
-  .site-name { font-size: 21px; gap: 8px; }
+  .site-name { font-size: 1.1875rem; gap: 8px; }
   .site-logo { width: 34px; height: 34px; }
   .site-nav {
     width: calc(100% + 40px);
@@ -312,7 +310,6 @@ a.alumni-name:hover { color: var(--accent); }
   .site-nav a { flex-shrink: 0; white-space: nowrap; font-size: 14px; padding: 8px 0 9px; }
   .member-grid, .alumni-grid { grid-template-columns: minmax(0, 1fr); }
   .course-hero { flex-direction: column-reverse; align-items: stretch; gap: 18px; padding: 18px; }
-  .course-hero h1 { font-size: 28px; }
   .course-hero-fig { width: 100%; }
   .lec { grid-template-columns: 24px minmax(0, 1fr) auto; }
   .lec::before { grid-row: 1; grid-column: 1; }

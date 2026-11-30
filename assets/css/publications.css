@@ -22,7 +22,7 @@
 .pub-body { min-width: 0; }
 .pub-body h3 {
   margin: 0;
-  font: 600 1.125rem/1.35 var(--font-body);
+  font: 600 1.0625rem/1.35 var(--font-body);
   letter-spacing: -.008em;
 }
 .pub-body .pub-title {
@@ -64,7 +64,6 @@
 .pub-award strong { font-weight: 600; color: var(--ink); }
 
 .bibliography-head { margin-bottom: 1.75rem; }
-.bibliography-head h1 { font-size: clamp(2.65rem, 6vw, 4.25rem); }
 .bibliography-key {
   max-width: 53rem;
   margin: .9rem 0 0;
@@ -152,7 +151,6 @@
 }
 .pub-section h2 {
   padding-top: .2rem;
-  font-size: 1.65rem;
   line-height: 1.12;
   text-wrap: balance;
 }
@@ -164,6 +162,6 @@
   .publication-search { flex-basis: 100%; }
   .paper-filters { gap: 0 1.1rem; }
   .pub-section { display: block; margin-top: 1.75rem; }
-  .pub-section h2 { margin-bottom: 1rem; font-size: 1.5rem; }
+  .pub-section h2 { margin-bottom: 1rem; }
   .pub-numbered { grid-template-columns: 1.6rem minmax(0, 1fr); gap: .35rem; }
 }
