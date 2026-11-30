@@ -10,6 +10,7 @@
       offerings:
         - term: Fall 2026
           topic: Mathematical Foundations of Modern Artificial Intelligence
+          url: /MA1407_2026
         - term: Fall 2025
           topic: Design and Analysis of Algorithms and Optimization Methods
           url: /MA1407
@@ -43,6 +44,7 @@
       figure: ie631
       offerings:
         - term: Spring 2025
+          url: /IE631_2025
         - term: Spring 2023
           url: /IE631
     - code: DS801
@@ -52,6 +54,11 @@
       url: /DS801
 - institution: Lecture series
   courses:
+    - code: POSTECH
+      title: CALOP 2026 Winter Lecture Series
+      figure: combopt
+      terms: January 28, 2026
+      url: /CALOP_2026
     - code: POSTECH
       title: Introduction to Modern Combinatorial Optimization
       figure: combopt
