@@ -60,4 +60,6 @@ themes:
 
 - B.S. in Industrial and Management Engineering
 
+#### Gyeonggi Science High School <span class="bio-years">2008–2010</span>
+
 </section>
