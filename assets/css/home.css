@@ -65,7 +65,8 @@
 
 .profile-cv,
 .home-heading a,
-.home-background a,
+.bio-box a,
+.home-affiliations a,
 .home-updates a {
   text-decoration-thickness: 1px;
   text-underline-offset: 0.2em;
@@ -99,6 +100,36 @@
 
 .profile-contact span:first-child { flex-basis: 100%; }
 
+.bio-box {
+  padding: clamp(1.1rem, 3vw, 2rem);
+  margin-bottom: clamp(1.5rem, 3vw, 2.5rem);
+  background: var(--surface-2);
+  border: 1px solid var(--rule);
+  border-radius: .4rem;
+}
+.bio-box h2 { font-size: clamp(1.85rem, 3vw, 2.35rem); }
+.bio-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem clamp(2rem, 6vw, 5rem);
+  margin-top: 1.15rem;
+}
+.bio-columns h3 { font-size: 1.35rem; color: var(--accent-dark); }
+.bio-columns dl { margin: .7rem 0 0; }
+.bio-columns dt { font-weight: 600; }
+.bio-columns dt:not(:first-child) { margin-top: .85rem; }
+.bio-columns dd { margin: .12rem 0 0; font-size: 1rem; line-height: 1.45; }
+.bio-years {
+  display: inline-block;
+  margin-left: .4rem;
+  font-size: .875rem;
+  font-weight: 400;
+  color: var(--muted);
+  white-space: nowrap;
+}
+@media (max-width: 46rem) {
+  .bio-columns { grid-template-columns: 1fr; }
+}
 .home-section {
   border-top: 1px solid var(--rule);
   padding: clamp(1.65rem, 3vw, 2.5rem) 0;
@@ -197,8 +228,7 @@
   line-height: 1.4;
 }
 
-.home-background { padding-bottom: 0; }
-.home-biography p:last-child { margin-bottom: 0; }
+.home-affiliations { padding-bottom: 0; }
 .home-affiliations h3 { margin-bottom: 0.65rem; font-size: 1.45rem; }
 .home-affiliations li { font-size: 1rem; line-height: 1.5; }
 .home-affiliations li + li { margin-top: 0.5rem; }

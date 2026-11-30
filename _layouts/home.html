@@ -25,6 +25,11 @@ layout: default
   </div>
 </header>
 
+<section class="bio-box" aria-labelledby="about">
+  <h2 id="about">Academic background</h2>
+  <div class="bio-columns">{{ content }}</div>
+</section>
+
 <section class="home-section" id="research" aria-labelledby="research-interests">
   <div class="home-heading">
     <h2 id="research-interests">Research</h2>
@@ -62,15 +67,13 @@ layout: default
   {% endif %}
 </div>
 
-<section class="home-section home-background" aria-labelledby="about">
-  <div class="home-heading"><h2 id="about">Academic background</h2></div>
+<section class="home-section home-affiliations" aria-labelledby="affiliations">
+  <div class="home-heading"><h2 id="affiliations">Affiliations and research group</h2></div>
   <div class="home-columns">
-    <div class="home-biography">{{ content }}</div>
-    <div class="home-affiliations">
-      {% if profile.affiliations.size > 0 %}
-        <h3>Affiliations</h3>
-        <ul>{% for affiliation in profile.affiliations %}<li>{{ affiliation | escape }}</li>{% endfor %}</ul>
-      {% endif %}
+    {% if profile.affiliations.size > 0 %}
+    <ul>{% for affiliation in profile.affiliations %}<li>{{ affiliation | escape }}</li>{% endfor %}</ul>
+    {% endif %}
+    <div>
       <h3><a href="{{ '/group/' | relative_url }}">{{ profile.lab_name | default: 'Research group' | escape }}</a></h3>
       <p>{{ site.data.members.size }} members at {{ profile.group_affiliations | escape }}.</p>
       {% if profile.recruiting_short and profile.recruiting_short != "" %}

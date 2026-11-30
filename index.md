@@ -22,8 +22,29 @@ themes:
     text: "My training in industrial engineering draws me to problems in production, logistics, and healthcare. I have worked with semiconductor companies on optimization and machine learning for memory design and testing, and welcome collaborations on related problems."
 ---
 
-Before joining the [Department of Mathematical Sciences](https://www.math.snu.ac.kr) at [Seoul National University](https://en.snu.ac.kr), I was an assistant professor in the [Department of Industrial and Systems Engineering](https://ie.kaist.ac.kr) at [KAIST](https://www.kaist.ac.kr/en/).
+<section markdown="1">
 
-I completed my alternative military service as a postdoctoral researcher with [Sang-il Oum](https://dimag.ibs.re.kr/home/sangil/) in the [Discrete Mathematics Group](https://dimag.ibs.re.kr/) at the Institute for Basic Science (IBS), where I received the [IBS Young Scientist Fellowship](https://www.ibs.re.kr/ysf/).
+### Appointments
 
-I received my Ph.D. from the [Algorithms, Combinatorics, and Optimization](http://aco.math.cmu.edu/) program at the [Tepper School of Business](https://www.cmu.edu/tepper/), and my B.S. in Industrial and Management Engineering from [POSTECH](https://www.postech.ac.kr/eng/).
+[Seoul National University](https://en.snu.ac.kr) <span class="bio-years">2025–present</span>
+: Assistant Professor, [Department of Mathematical Sciences](https://www.math.snu.ac.kr)
+
+[KAIST](https://www.kaist.ac.kr/en/) <span class="bio-years">2022–2025</span>
+: Assistant Professor, [Department of Industrial and Systems Engineering](https://ie.kaist.ac.kr)
+
+Institute for Basic Science (IBS) <span class="bio-years">2019–2022</span>
+: Postdoctoral researcher, [Discrete Mathematics Group](https://dimag.ibs.re.kr/). I completed my alternative military service with [Sang-il Oum](https://dimag.ibs.re.kr/home/sangil/) and held an [IBS Young Scientist Fellowship](https://www.ibs.re.kr/ysf/) from 2021 to 2022.
+
+</section>
+
+<section markdown="1">
+
+### Education
+
+Carnegie Mellon University <span class="bio-years">2014–2019</span>
+: Ph.D. in [Algorithms, Combinatorics, and Optimization (ACO)](https://aco.math.cmu.edu/). I was based in the Operations Research group at the [Tepper School of Business](https://www.cmu.edu/tepper/programs/phd/joint-phd-programs/algorithms-combinatorics-and-optimization). ACO is jointly administered by Tepper, the Computer Science Department, and the Department of Mathematical Sciences.
+
+[POSTECH](https://www.postech.ac.kr/eng/) <span class="bio-years">2010–2014</span>
+: B.S. in Industrial and Management Engineering
+
+</section>
