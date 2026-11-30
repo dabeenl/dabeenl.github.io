@@ -52,11 +52,6 @@
 - institution: Lecture series
   courses:
     - code: POSTECH
-      title: CALOP 2026 Winter Lecture Series
-      figure: combopt
-      terms: January 28, 2026
-      url: /CALOP_2026
-    - code: POSTECH
       title: Introduction to Modern Combinatorial Optimization
       figure: combopt
       terms: Winter Lecture Series 2025
