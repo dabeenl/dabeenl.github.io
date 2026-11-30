@@ -13,8 +13,8 @@
 | 연구과제·산학과제 | `_data/projects.yml` |
 | 강의 목록, 연도별 토픽 | `_data/courses.yml` (`offerings:`에 학기·토픽을 적음. 강의 페이지 자체는 지금처럼 `MA1407.html` 등을 직접 편집) |
 | 강의·과제·홈 그림 | 그림은 `python3 _tools/make_figures.py`로 생성됩니다(색·모양은 그 스크립트에서 수정). 직접 그린 SVG를 써도 됩니다: `_includes/figures/*.svg` 파일을 만들고 `courses.yml`/`projects.yml`의 `figure:`에 파일 이름(확장자 제외)을 적음. 비우면 그림 없이 표시 |
-| 소개 글, 연구 관심사 문단 | `index.md` |
-| 연락처, 링크 버튼, 관심사 칩, 모집 안내 문구, 단체 사진 | `_data/profile.yml` |
+| 첫 화면 소개, 연구 주제별 설명과 그림, 약력 | `index.md` |
+| 연락처, 외부 프로필 링크, 모집 안내 문구, 단체 사진 | `_data/profile.yml` |
 | 공동연구자 목록 | `_data/collaborators.yml` |
 | 상단 메뉴 | `_config.yml`의 `nav:` |
 | 색·서체·간격 | `assets/css/style.css` 맨 위 `:root` |
@@ -40,7 +40,7 @@
 ```
 
 - `authors`의 이름이 `members.yml`이나 `alumni.yml`에 있으면 자동으로 밑줄이 그어집니다. `*`는 교신저자, `(α–β)`는 알파벳 순 표시로 그대로 적습니다.
-- `featured: true`를 추가하면 홈 화면 "Recent papers"에 보입니다(앞에서부터 3편).
+- `featured: true`를 추가하면 홈 화면 "Recent publications"에 보입니다(앞에서부터 5편).
 - 첫 번째 링크가 제목 링크로 쓰입니다.
 - 논문으로 받은 상은 `awards:` 목록에 `text`(필수), `url`·`source`(선택)를 적으면 논문 아래에 한 줄씩 굵게 표시되고, `url`이 있으면 옆에 작은 링크가 붙습니다.
 - `type: preprint`인 항목은 연도와 상관없이 맨 위 "Preprints" 묶음에 모입니다(`year`는 그대로 적어 두세요).

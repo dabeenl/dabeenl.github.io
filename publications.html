@@ -5,77 +5,80 @@ permalink: /publications/
 description: "Papers and preprints by Dabeen Lee on optimization, online learning, and reinforcement learning theory."
 ---
 {% assign p = site.data.profile %}
-<section class="page-head">
-  <div>
-    <h1>Publications</h1>
-    <p class="muted legend">* corresponding author &middot; <span class="member">underlined</span> names are group members and alumni &middot; (α–β) alphabetical author order</p>
-  </div>
-  <div class="chip-links">
-    {% if p.scholar and p.scholar != "" %}<a class="chip-link" href="{{ p.scholar }}">Google Scholar</a>{% endif %}
-    {% if p.arxiv and p.arxiv != "" %}<a class="chip-link" href="{{ p.arxiv }}">arXiv</a>{% endif %}
-    {% if p.dblp and p.dblp != "" %}<a class="chip-link" href="{{ p.dblp }}">DBLP</a>{% endif %}
-  </div>
-</section>
-
-<div class="filters" role="group" aria-label="Filter publications">
-  <button type="button" class="filter active" data-filter="all">All</button>
-  <button type="button" class="filter" data-filter="preprint">Preprints</button>
-  <button type="button" class="filter" data-filter="journal">Journal articles</button>
-  <button type="button" class="filter" data-filter="conference">Conference papers</button>
-</div>
-
 {% assign all = site.data.publications %}
 {% assign preprints = all | where: "type", "preprint" %}
 {% assign papers = all | where_exp: "p", "p.type != 'preprint'" %}
-{% assign total = all.size %}
-{% assign paper_total = total | minus: preprints.size %}
+<div class="bibliography">
+  <header class="bibliography-head">
+    <h1>Publications</h1>
+    <p class="bibliography-key">* Corresponding author &nbsp;·&nbsp; <span class="member">Underlined</span> names are group members and alumni &nbsp;·&nbsp; (α–β) Alphabetical author order</p>
+    {% if p.scholar != '' or p.arxiv != '' or p.dblp != '' %}
+    <div class="bibliography-links">
+      {% if p.scholar and p.scholar != '' %}<a href="{{ p.scholar }}">Google Scholar</a>{% endif %}
+      {% if p.arxiv and p.arxiv != '' %}<a href="{{ p.arxiv }}">arXiv</a>{% endif %}
+      {% if p.dblp and p.dblp != '' %}<a href="{{ p.dblp }}">DBLP</a>{% endif %}
+    </div>
+    {% endif %}
+  </header>
 
-{% if preprints.size > 0 %}
-<section class="section pub-section">
-  <h2>Preprints</h2>
-  <div class="pub-list">
-  {% for pub in preprints %}{% assign n = total | minus: forloop.index0 %}{% include publication.html pub=pub num=n %}{% endfor %}
+  <div class="bibliography-tools" hidden>
+    <div class="publication-search">
+      <label for="paper-search">Search publications</label>
+      <input type="search" id="paper-search" placeholder="Title, author, venue, or year" aria-controls="paper-results">
+    </div>
+    <div class="paper-filters" role="group" aria-label="Publication type">
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="preprint" aria-pressed="false">Preprints</button>
+      <button type="button" data-filter="journal" aria-pressed="false">Journal articles</button>
+      <button type="button" data-filter="conference" aria-pressed="false">Conference papers</button>
+      <button type="button" data-filter="thesis" aria-pressed="false">Thesis</button>
+    </div>
+    <div class="paper-feedback">
+      <span id="paper-status" role="status"></span>
+      <button type="button" id="paper-reset" hidden>Clear filters</button>
+    </div>
   </div>
-</section>
-{% endif %}
 
-{% if papers.size > 0 %}
-<section class="section pub-section">
-  <h2>Journal articles and conference papers</h2>
-  <div class="pub-list">
-  {% for pub in papers %}{% assign n = paper_total | minus: forloop.index0 %}{% include publication.html pub=pub num=n %}{% endfor %}
+  <div id="paper-results">
+    {% if preprints.size > 0 %}
+    <section class="pub-section" aria-labelledby="preprints">
+      <h2 id="preprints">Preprints</h2>
+      <div class="pub-list">
+        {% for pub in preprints %}
+          {% assign n = all.size | minus: forloop.index0 %}
+          {% include publication.html pub=pub num=n %}
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+
+    {% if papers.size > 0 %}
+    <section class="pub-section" aria-labelledby="published-papers">
+      <h2 id="published-papers">Journal articles and conference papers</h2>
+      <div class="pub-list">
+        {% for pub in papers %}
+          {% assign n = papers.size | minus: forloop.index0 %}
+          {% include publication.html pub=pub num=n %}
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+
+    <section class="pub-section" aria-labelledby="thesis">
+      <h2 id="thesis">Ph.D. thesis</h2>
+      <article class="pub" data-type="thesis" data-year="2019">
+        <div class="pub-body">
+          <h3><a class="pub-title" href="{{ '/thesis.pdf' | relative_url }}">Cutting planes and integrality of polyhedra: structure and complexity</a></h3>
+          <p class="pub-authors">Dabeen Lee</p>
+          <p class="pub-meta">
+            Tepper School of Business, Carnegie Mellon University, 2019
+            <a class="pub-link" href="{{ '/thesis.pdf' | relative_url }}">[PDF]</a>
+            <a class="pub-link" href="{{ '/defense.pdf' | relative_url }}">[slides]</a>
+          </p>
+          <p class="pub-award"><strong>Gerald L. Thompson Doctoral Dissertation Award, Tepper School of Business, CMU, 2019</strong> <a class="pub-link" href="https://www.cmu.edu/tepper/programs/phd/student-awards">[Tepper]</a></p>
+        </div>
+      </article>
+    </section>
   </div>
-</section>
-{% endif %}
-
-<section class="section">
-  <h2>Ph.D. thesis</h2>
-  <div class="pub-list">
-    <article class="pub">
-      <a class="pub-title" href="{{ '/thesis.pdf' | relative_url }}">Cutting planes and integrality of polyhedra: structure and complexity</a>
-      <p class="pub-authors">Dabeen Lee</p>
-      <p class="pub-meta"><span class="muted">Tepper School of Business, Carnegie Mellon University, 2019</span> <a class="pub-link" href="{{ '/thesis.pdf' | relative_url }}">pdf</a> <a class="pub-link" href="{{ '/defense.pdf' | relative_url }}">slides</a></p>
-      <p class="pub-award"><strong>Gerald L. Thompson Doctoral Dissertation Award, Tepper School of Business, CMU, 2019</strong> <a class="pub-link" href="https://www.cmu.edu/tepper/programs/phd/student-awards">Tepper</a></p>
-    </article>
-  </div>
-</section>
-
-<script>
-(function () {
-  var buttons = document.querySelectorAll('.filter');
-  var pubs = document.querySelectorAll('.pub-section .pub');
-  var blocks = document.querySelectorAll('.pub-section');
-  buttons.forEach(function (button) {
-    button.addEventListener('click', function () {
-      var filter = button.getAttribute('data-filter');
-      buttons.forEach(function (b) { b.classList.toggle('active', b === button); });
-      pubs.forEach(function (pub) {
-        pub.hidden = !(filter === 'all' || pub.getAttribute('data-type') === filter || (filter === 'conference' && pub.hasAttribute('data-conference')));
-      });
-      blocks.forEach(function (block) {
-        block.hidden = !block.querySelector('.pub:not([hidden])');
-      });
-    });
-  });
-})();
-</script>
+</div>
+<script src="{{ '/assets/js/publications.js' | relative_url }}" defer></script>

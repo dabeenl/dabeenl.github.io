@@ -7,7 +7,7 @@ description: "Courses taught by Dabeen Lee at Seoul National University and KAIS
 <section class="page-head">
   <div>
     <h1>Teaching</h1>
-    <p class="muted lead">Course pages with lecture notes, syllabi, and assignments.</p>
+    <p class="muted lead">Lecture notes, syllabi, and assignments from courses I have taught.</p>
   </div>
 </section>
 
@@ -20,10 +20,19 @@ description: "Courses taught by Dabeen Lee at Seoul National University and KAIS
       {% if c.figure and c.figure != "" %}<div class="thumb">{% include figures/{{ c.figure }}.svg %}</div>{% endif %}
       <div class="course-text">
         <span class="course-code">{{ c.code }}</span>
-        {% if c.url and c.url != "" %}<a class="row-title" href="{{ c.url | relative_url }}">{{ c.title | escape }}</a>{% else %}<span class="row-title">{{ c.title | escape }}</span>{% endif %}
+        <h3 class="row-title">{% if c.url and c.url != "" %}<a href="{{ c.url | relative_url }}">{{ c.title | escape }}</a>{% else %}{{ c.title | escape }}{% endif %}</h3>
         {% if c.offerings %}
         <ul class="offerings">
-          {% for o in c.offerings %}<li><span class="offering-term">{{ o.term | escape }}</span>{% if o.url and o.url != "" %}<a href="{{ o.url | relative_url }}">{{ o.topic | escape }}</a>{% else %}{{ o.topic | escape }}{% endif %}</li>{% endfor %}
+          {% for o in c.offerings %}
+          <li>
+            {% if o.url and o.url != "" %}
+              <a class="offering-term" href="{{ o.url | relative_url }}" aria-label="{{ c.title | escape }}, {{ o.term | escape }}">{{ o.term | escape }}</a>
+            {% else %}
+              <span class="offering-term">{{ o.term | escape }}</span>
+            {% endif %}
+            {% if o.topic %}<span>{{ o.topic | escape }}</span>{% endif %}
+          </li>
+          {% endfor %}
         </ul>
         {% else %}<span class="muted">{{ c.terms | escape }}</span>{% endif %}
       </div>

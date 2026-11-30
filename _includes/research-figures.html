@@ -1,6 +1,9 @@
-<div class="figs" aria-label="Research themes">
-  <figure class="fig">{% include figures/h-opt.svg %}<figcaption><strong>Optimization</strong><span>(discrete, continuous, stochastic)</span></figcaption></figure>
-  <figure class="fig">{% include figures/h-learn.svg %}<figcaption><strong>Learning algorithms</strong><span>(bandits, online learning, reinforcement learning)</span></figcaption></figure>
-  <figure class="fig">{% include figures/h-ai.svg %}<figcaption><strong>AI</strong><span>(mathematical foundations, AI for mathematics)</span></figcaption></figure>
-  <figure class="fig">{% include figures/h-apps.svg %}<figcaption><strong>Applications</strong><span>(production, logistics, healthcare, semiconductors)</span></figcaption></figure>
+<div class="research-themes">
+  {% for theme in page.themes %}
+  <section class="research-theme">
+    <div class="research-diagram">{% include figures/{{ theme.figure }}.svg %}</div>
+    <h3>{{ theme.title | escape }}</h3>
+    <p>{{ theme.text | escape }}</p>
+  </section>
+  {% endfor %}
 </div>

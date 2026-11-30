@@ -2,46 +2,59 @@
 layout: default
 title: Projects
 permalink: /projects/
-description: "Research grants and industry projects led or co-led by Dabeen Lee."
+description: "Dabeen Lee’s research grants in optimization and AI and industry collaborations on semiconductor memory design and testing."
 ---
-<section class="page-head">
-  <div>
-    <h1>Projects</h1>
-    <p class="muted lead">Research grants and industry collaborations, with the funding program for each.</p>
-  </div>
-</section>
+<div class="projects">
+  <header class="page-head">
+    <div>
+      <h1>Projects</h1>
+      <p class="muted lead">My research projects span optimization and AI. My industry collaborations focus on designing and testing semiconductor memory.</p>
+      <nav class="section-links" aria-label="Project categories">
+        <a href="#research-grants">Research grants</a>
+        <a href="#industry-projects">Industry projects</a>
+      </nav>
+    </div>
+  </header>
 
-<section class="section">
-  <h2>Research grants <span class="count">{{ site.data.projects.grants.size }}</span></h2>
-  <div class="rows">
-  {% assign this_year = site.time | date: "%Y" | plus: 0 %}
-  {% for g in site.data.projects.grants %}
-    {% if g.status and g.status != "" %}{% assign status = g.status %}{% else %}{% assign end_year = g.period | split: "–" | last | strip | plus: 0 %}{% if end_year >= this_year %}{% assign status = "ongoing" %}{% else %}{% assign status = "completed" %}{% endif %}{% endif %}
-    <article class="row">
-      <span class="row-period">{{ g.period }}<span class="tag tag-status tag-{{ status }}">{{ status }}</span></span>
-      <div class="row-text">
-        <span class="row-title">{{ g.title | escape }}</span>
-        <span class="muted">{{ g.program | escape }}{% if g.funder and g.funder != "" %} &middot; {{ g.funder | escape }}{% endif %}</span>
-      </div>
-      {% if g.figure and g.figure != "" %}<div class="row-fig">{% include figures/{{ g.figure }}.svg %}</div>{% endif %}
-    </article>
-  {% endfor %}
-  </div>
-</section>
+  <section class="section" aria-labelledby="research-grants">
+    <h2 id="research-grants">Research grants <span class="count">{{ site.data.projects.grants.size }}</span></h2>
+    <div class="rows">
+    {% assign this_year = site.time | date: "%Y" | plus: 0 %}
+    {% for g in site.data.projects.grants %}
+      {% assign status = g.status %}
+      {% unless status and status != "" %}
+        {% assign end_year = g.period | split: "–" | last | strip | plus: 0 %}
+        {% if end_year >= this_year %}{% assign status = "ongoing" %}{% else %}{% assign status = "completed" %}{% endif %}
+      {% endunless %}
+      {% assign anchor = g.id | default: g.title | slugify %}
+      <article class="row" id="{{ anchor }}">
+        <span class="row-period">{{ g.period }}<span class="tag tag-status tag-{{ status }}">{{ status }}</span></span>
+        <div class="row-text">
+          <h3 class="row-title"><a href="#{{ anchor }}">{{ g.title | escape }}</a></h3>
+          <span class="project-program">{{ g.program | escape }}</span>
+          {% if g.funder and g.funder != "" %}<span class="muted">{{ g.funder | escape }}</span>{% endif %}
+        </div>
+        {% if g.figure and g.figure != "" %}<div class="row-fig">{% include figures/{{ g.figure }}.svg %}</div>{% endif %}
+      </article>
+    {% endfor %}
+    </div>
+  </section>
 
-<section class="section">
-  <h2>Industry projects <span class="count">{{ site.data.projects.industry.size }}</span></h2>
-  <div class="rows">
-  {% for g in site.data.projects.industry %}
-    {% assign status = g.status | default: "completed" %}
-    <article class="row">
-      <span class="row-period">{{ g.period }}<span class="tag tag-status tag-{{ status }}">{{ status }}</span></span>
-      <div class="row-text">
-        <span class="row-title">{{ g.title | escape }}</span>
-        <span class="muted">{{ g.partner | escape }}</span>
-      </div>
-      {% if g.figure and g.figure != "" %}<div class="row-fig">{% include figures/{{ g.figure }}.svg %}</div>{% endif %}
-    </article>
-  {% endfor %}
-  </div>
-</section>
+  <section class="section" aria-labelledby="industry-projects">
+    <h2 id="industry-projects">Industry projects <span class="count">{{ site.data.projects.industry.size }}</span></h2>
+    <div class="rows">
+    {% for g in site.data.projects.industry %}
+      {% assign status = g.status | default: "completed" %}
+      {% assign anchor = g.id | default: g.title | slugify %}
+      <article class="row" id="{{ anchor }}">
+        <span class="row-period">{{ g.period }}<span class="tag tag-status tag-{{ status }}">{{ status }}</span></span>
+        <div class="row-text">
+          <h3 class="row-title"><a href="#{{ anchor }}">{{ g.title | escape }}</a></h3>
+          <span class="muted">{{ g.partner | escape }}</span>
+        </div>
+        {% if g.figure and g.figure != "" %}<div class="row-fig">{% include figures/{{ g.figure }}.svg %}</div>{% endif %}
+      </article>
+    {% endfor %}
+    </div>
+  </section>
+</div>

@@ -3,8 +3,10 @@
 # this year or later, Completed otherwise. Add "status: ongoing" or "status: completed" to override.
 # Industry projects are tagged Completed unless "status: ongoing" is set.
 # figure: name of a drawing in _includes/figures/ (without .svg), shown to the right of the project.
+# id: optional permanent anchor, useful when linking to a project from News.
 grants:
   - period: 2026 – 2033
+    id: science-research-center
     title: Center for foundations of mathematical algorithms and security
     figure: p-src
     program: Science Research Center (SRC)

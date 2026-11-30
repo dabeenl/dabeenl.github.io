@@ -1,0 +1,8 @@
+<ul class="home-updates">
+  {% for item in include.items %}
+  <li>
+    <strong>{{ item.label | escape }}</strong>
+    {{ item.text | markdownify }}
+  </li>
+  {% endfor %}
+</ul>

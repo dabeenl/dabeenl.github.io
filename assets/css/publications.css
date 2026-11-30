@@ -1,0 +1,169 @@
+/* Citations appear in both the bibliography and the home page's recent papers. */
+.pub-list {
+  display: flex;
+  flex-direction: column;
+}
+.pub {
+  padding: 1.15rem 0;
+  border-top: 1px solid var(--rule);
+}
+.pub-numbered {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  gap: .8rem;
+  align-items: baseline;
+}
+.pub-num {
+  color: var(--muted);
+  font-size: .875rem;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+}
+.pub-body { min-width: 0; }
+.pub-body h3 {
+  margin: 0;
+  font: 600 1.125rem/1.35 var(--font-body);
+  letter-spacing: -.008em;
+}
+.pub-body .pub-title {
+  font: inherit;
+  color: var(--ink);
+  text-decoration: none;
+}
+.pub-body a.pub-title:hover,
+.pub-body a.pub-title:focus-visible {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+.pub-body p { margin: .22rem 0 0; }
+.pub-authors { font-size: 1rem; line-height: 1.4; }
+.pub-authors .member,
+.bibliography-key .member {
+  text-decoration: underline;
+  text-decoration-color: var(--accent-line);
+  text-underline-offset: .15em;
+}
+.pub-body .pub-meta,
+.pub-award {
+  display: block;
+  font-size: .9375rem;
+  line-height: 1.45;
+  color: var(--muted);
+}
+.pub-meta .pub-venue { font-style: italic; font-weight: 400; }
+.pub-meta .edition-label { margin-right: .35em; }
+.pub-link {
+  display: inline-block;
+  margin-left: .15em;
+  color: var(--accent);
+  font-weight: 500;
+  text-decoration: none;
+}
+.pub-link:hover, .pub-link:focus-visible { text-decoration: underline; }
+.pub-award strong { font-weight: 600; color: var(--ink); }
+
+.bibliography-head { margin-bottom: 1.75rem; }
+.bibliography-head h1 { font-size: clamp(2.65rem, 6vw, 4.25rem); }
+.bibliography-key {
+  max-width: 53rem;
+  margin: .9rem 0 0;
+  color: var(--muted);
+  font-size: .9375rem;
+  line-height: 1.55;
+}
+.bibliography-links { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: .75rem; }
+.bibliography-tools {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: .65rem 1.5rem;
+  border-top: 1px solid var(--rule);
+  padding-top: .95rem;
+}
+.publication-search { flex: 1 1 14rem; }
+.publication-search label {
+  display: block;
+  margin-bottom: .25rem;
+  font-size: .875rem;
+  font-weight: 600;
+}
+.publication-search input {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 2.65rem;
+  padding: .45rem .75rem;
+  border: 1px solid var(--accent-line);
+  border-radius: .25rem;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1rem;
+}
+.publication-search input::placeholder { color: var(--muted); opacity: 1; }
+.paper-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 1rem;
+}
+.paper-filters button, #paper-reset {
+  padding: .4rem 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--muted);
+  font: 500 .9375rem/1.4 var(--font-body);
+  cursor: pointer;
+}
+.paper-filters button {
+  min-height: 2.65rem;
+  border-bottom: 2px solid transparent;
+}
+.paper-filters button[aria-pressed="true"] {
+  border-bottom-color: var(--accent);
+  color: var(--accent);
+  font-weight: 700;
+}
+.paper-filters button:hover, #paper-reset:hover { color: var(--accent); }
+.paper-feedback {
+  display: flex;
+  align-items: center;
+  column-gap: 1rem;
+  width: 100%;
+  color: var(--muted);
+  font-size: .875rem;
+}
+#paper-reset {
+  padding: 0;
+  color: var(--accent);
+  font-size: inherit;
+  text-decoration: underline;
+  text-underline-offset: .16em;
+}
+.pub-section {
+  display: grid;
+  grid-template-columns: minmax(9rem, 1fr) minmax(0, 3.5fr);
+  gap: 1.5rem 2rem;
+  align-items: start;
+  margin-top: 2.5rem;
+  padding-top: .875rem;
+  border-top: 1px solid var(--accent-line);
+}
+.pub-section h2 {
+  padding-top: .2rem;
+  font-size: 1.65rem;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+.pub-section .pub { border: 0; }
+.pub-section .pub-list > .pub:first-child,
+.pub-section > .pub { padding-top: .2rem; }
+
+@media (max-width: 760px) {
+  .publication-search { flex-basis: 100%; }
+  .paper-filters { gap: 0 1.1rem; }
+  .pub-section { display: block; margin-top: 1.75rem; }
+  .pub-section h2 { margin-bottom: 1rem; font-size: 1.5rem; }
+  .pub-numbered { grid-template-columns: 1.6rem minmax(0, 1fr); gap: .35rem; }
+}

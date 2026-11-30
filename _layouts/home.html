@@ -1,70 +1,88 @@
 ---
 layout: default
 ---
-{% assign p = site.data.profile %}
-<section class="hero">
-  <img class="hero-photo" src="{{ p.photo | relative_url }}" alt="{{ p.name }}">
-  <div class="hero-text">
-    <h1 class="hero-name">{{ p.name }}</h1>
-    <p class="hero-title">{{ p.title }}</p>
-    <p class="hero-affil">{% for a in p.affiliations %}{{ a }}{% unless forloop.last %}<br>{% endunless %}{% endfor %}</p>
-    <p class="hero-contact">
-      {% if p.office and p.office != "" %}<span>Office {{ p.office }}</span>{% endif %}
-      {% if p.phone and p.phone != "" %}<span>{{ p.phone }}</span>{% endif %}
-      {% if p.email and p.email != "" %}<span>{{ p.email }}</span>{% endif %}
-    </p>
-    <div class="chip-links">
-      {% if p.cv and p.cv != "" %}<a class="chip-link" href="{{ p.cv | relative_url }}">CV (pdf)</a>{% endif %}
-      {% if p.scholar and p.scholar != "" %}<a class="chip-link" href="{{ p.scholar }}">Google Scholar</a>{% endif %}
-      {% if p.arxiv and p.arxiv != "" %}<a class="chip-link" href="{{ p.arxiv }}">arXiv</a>{% endif %}
-      {% if p.dblp and p.dblp != "" %}<a class="chip-link" href="{{ p.dblp }}">DBLP</a>{% endif %}
-      {% if p.github and p.github != "" %}<a class="chip-link" href="{{ p.github }}">GitHub</a>{% endif %}
+{% assign profile = site.data.profile %}
+<header class="profile-intro" aria-labelledby="profile-name">
+  <div class="profile-summary">
+    <h1 id="profile-name">{{ profile.name | escape }}</h1>
+    <p class="profile-position">{{ profile.title | escape }}</p>
+    <div class="profile-lead">{{ page.introduction | markdownify }}</div>
+    <div class="profile-actions">
+      <a class="profile-publications" href="{{ '/publications/' | relative_url }}">Publications</a>
+      {% if profile.cv and profile.cv != "" %}<a class="profile-cv" href="{{ profile.cv | relative_url }}">Curriculum vitae <span>(PDF)</span></a>{% endif %}
+    </div>
+  </div>
+
+  <div class="profile-details">
+    {% if profile.photo and profile.photo != "" %}
+      <img class="profile-portrait" src="{{ profile.photo | relative_url }}" alt="Portrait of {{ profile.name | escape }}" width="480" height="600">
+    {% endif %}
+    <address class="profile-contact">
+      {% if profile.email and profile.email != "" %}<span>{{ profile.email | escape }}</span>{% endif %}
+      {% if profile.office and profile.office != "" %}<span>Office {{ profile.office | escape }}</span>{% endif %}
+      {% if profile.phone and profile.phone != "" %}<span>Tel. {{ profile.phone | escape }}</span>{% endif %}
+    </address>
+  </div>
+</header>
+
+<section class="home-section" id="research" aria-labelledby="research-interests">
+  <div class="home-heading">
+    <h2 id="research-interests">Research</h2>
+    <a href="{{ '/projects/' | relative_url }}">Research projects</a>
+  </div>
+  <p class="research-question">{{ page.research_question | escape }}</p>
+  {% include research-figures.html %}
+</section>
+
+<div class="home-recent">
+  <section class="home-section" id="recent-publications" aria-labelledby="recent-papers">
+    <div class="home-heading">
+      <h2 id="recent-papers">Recent publications</h2>
+      <a href="{{ '/publications/' | relative_url }}">All publications</a>
+    </div>
+    {% assign featured = site.data.publications | where: 'featured', true %}
+    {% if featured.size == 0 %}{% assign featured = site.data.publications %}{% endif %}
+    <div class="home-papers">
+      {% for pub in featured limit: 5 %}{% include publication.html pub=pub %}{% endfor %}
+    </div>
+  </section>
+  {% if site.data.news.size > 0 %}
+  <section class="home-section home-news" aria-labelledby="news">
+    <div class="home-heading"><h2 id="news">News</h2></div>
+    {% assign latest_news = site.data.news | slice: 0, 6 %}
+    {% include news-list.html items=latest_news %}
+    {% if site.data.news.size > 6 %}
+    <details class="earlier-news">
+      <summary>Earlier news</summary>
+      {% assign earlier_news = site.data.news | slice: 6, site.data.news.size %}
+      {% include news-list.html items=earlier_news %}
+    </details>
+    {% endif %}
+  </section>
+  {% endif %}
+</div>
+
+<section class="home-section home-background" aria-labelledby="about">
+  <div class="home-heading"><h2 id="about">Academic background</h2></div>
+  <div class="home-columns">
+    <div class="home-biography">{{ content }}</div>
+    <div class="home-affiliations">
+      {% if profile.affiliations.size > 0 %}
+        <h3>Affiliations</h3>
+        <ul>{% for affiliation in profile.affiliations %}<li>{{ affiliation | escape }}</li>{% endfor %}</ul>
+      {% endif %}
+      <h3><a href="{{ '/group/' | relative_url }}">{{ profile.lab_name | default: 'Research group' | escape }}</a></h3>
+      <p>{{ site.data.members.size }} members at {{ profile.group_affiliations | escape }}.</p>
+      {% if profile.recruiting_short and profile.recruiting_short != "" %}
+        <h3>Prospective students</h3>
+        {{ profile.recruiting_short | markdownify }}
+        <a href="{{ '/group/#prospective' | relative_url }}">How to apply</a>
+      {% endif %}
+      {% assign profile_urls = 'scholar,arxiv,dblp,github' | split: ',' %}
+      {% assign profile_labels = 'Google Scholar,arXiv,DBLP,GitHub' | split: ',' %}
+      {% for key in profile_urls %}{% if profile[key] and profile[key] != "" %}
+        <a class="profile-network" href="{{ profile[key] | escape }}">{{ profile_labels[forloop.index0] }}</a>
+      {% endif %}{% endfor %}
     </div>
   </div>
 </section>
-
-<div class="two-col">
-  <div class="col-main">
-    {{ content }}
-    {% if p.interests %}
-    <div class="chips">{% for t in p.interests %}<span class="chip">{{ t | escape }}</span>{% endfor %}</div>
-    {% endif %}
-    {% include research-figures.html %}
-
-    <section class="section">
-      <h2>Recent papers</h2>
-      {% assign featured = site.data.publications | where: "featured", true %}
-      {% if featured.size == 0 %}{% assign featured = site.data.publications | slice: 0, 5 %}{% endif %}
-      <div class="pub-list">
-      {% for pub in featured limit: 5 %}{% include publication.html pub=pub %}{% endfor %}
-      </div>
-      <a class="more-link" href="{{ '/publications/' | relative_url }}">All publications &rarr;</a>
-    </section>
-  </div>
-
-  <aside class="col-side">
-    <section class="card">
-      <h2>News</h2>
-      <ul class="news">
-      {% for n in site.data.news limit: 6 %}
-        <li><span class="news-label">{{ n.label | escape }}</span>{{ n.text | markdownify }}</li>
-      {% endfor %}
-      </ul>
-    </section>
-
-    <section class="card">
-      <h2>{{ p.lab_name | default: "Group" }}</h2>
-      <p>{{ site.data.members.size }} current members across {{ p.group_affiliations }}.</p>
-      <p class="muted">{% for m in site.data.members %}{{ m.name }}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
-      <a class="more-link" href="{{ '/group/' | relative_url }}">Meet the group &rarr;</a>
-    </section>
-
-    {% if p.recruiting_short and p.recruiting_short != "" %}
-    <section class="card card-tinted">
-      <h2>Prospective students</h2>
-      {{ p.recruiting_short | markdownify }}
-      <a class="more-link" href="{{ '/group/#prospective' | relative_url }}">How to apply &rarr;</a>
-    </section>
-    {% endif %}
-  </aside>
-</div>

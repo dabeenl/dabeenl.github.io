@@ -7,12 +7,12 @@
     - code: MA1407.000500
       title: Mathematical Algorithms II
       figure: ma1407
-      url: /MA1407
       offerings:
         - term: Fall 2026
           topic: Mathematical Foundations of Modern Artificial Intelligence
         - term: Fall 2025
           topic: Design and Analysis of Algorithms and Optimization Methods
+          url: /MA1407
     - code: "3341.454"
       title: Mathematical and Numerical Optimization
       figure: mno
@@ -23,18 +23,28 @@
     - code: IE331
       title: "Operations Research: Optimization"
       figure: ie331
-      terms: Spring 2023, 2024
-      url: /IE331
+      offerings:
+        - term: Spring 2024
+          url: /IE331
+        - term: Spring 2023
+          url: /IE331_2023
     - code: IE539
       title: Convex Optimization
       figure: ie539
-      terms: Fall 2022, 2023, 2024
-      url: /IE539
+      offerings:
+        - term: Fall 2024
+          url: /IE539
+        - term: Fall 2023
+          url: /IE539_2023
+        - term: Fall 2022
+          url: /IE539_2022
     - code: IE631
       title: Integer Programming
       figure: ie631
-      terms: Spring 2023, 2025
-      url: /IE631
+      offerings:
+        - term: Spring 2025
+        - term: Spring 2023
+          url: /IE631
     - code: DS801
       title: Advanced Optimization for Data Science
       figure: ds801

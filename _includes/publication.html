@@ -1,26 +1,43 @@
 {%- assign pub = include.pub -%}
-{%- assign authors = pub.authors -%}
-{%- for m in site.data.members -%}{%- capture tag -%}<span class="member">{{ m.name }}</span>{%- endcapture -%}{%- assign authors = authors | replace: m.name, tag -%}{%- endfor -%}
-{%- for m in site.data.alumni -%}{%- capture tag -%}<span class="member">{{ m.name }}</span>{%- endcapture -%}{%- assign authors = authors | replace: m.name, tag -%}{%- endfor -%}
-<article class="pub{% if include.num %} pub-numbered{% endif %}" data-type="{{ pub.type }}"{% if pub.conference %} data-conference="true"{% endif %}>
-  {% if include.num %}<span class="pub-num" aria-hidden="true">{{ include.num }}.</span>{% endif %}
+{%- assign authors = pub.authors | escape -%}
+{%- assign first = pub.links.first -%}
+{%- assign group_authors = site.data.members | concat: site.data.alumni -%}
+{%- for m in group_authors -%}
+  {%- assign name = m.name | escape -%}
+  {%- capture tag -%}<span class="member">{{ name }}</span>{%- endcapture -%}
+  {%- assign authors = authors | replace: name, tag -%}
+{%- endfor -%}
+<article class="pub{% if include.num %} pub-numbered{% endif %}" data-type="{{ pub.type }}" data-year="{{ pub.year }}"{% if pub.conference %} data-conference="true"{% endif %}>
+  {% if include.num %}<span class="pub-num">{{ include.num }}.</span>{% endif %}
   <div class="pub-body">
-  {% if pub.links and pub.links.size > 0 %}{% assign first = pub.links.first %}<a class="pub-title" href="{% if first.url contains '://' %}{{ first.url }}{% else %}{{ first.url | relative_url }}{% endif %}">{{ pub.title | escape }}</a>{% else %}<span class="pub-title">{{ pub.title | escape }}</span>{% endif %}
-  <p class="pub-authors">{{ authors }}</p>
-  <p class="pub-meta">
-    <span class="tag tag-{{ pub.type }}">{{ pub.type | capitalize }}</span>
-    {% if pub.venue %}<span class="pub-venue">{{ pub.venue | escape }}</span>{% endif %}
-    {% if pub.detail %}<span class="muted">&middot; {{ pub.detail | escape }}</span>{% endif %}
-    {% for l in pub.links %}<a class="pub-link" href="{% if l.url contains '://' %}{{ l.url }}{% else %}{{ l.url | relative_url }}{% endif %}">{{ l.label | escape }}</a>{% endfor %}
-  </p>
-  {% if pub.conference %}{% assign c = pub.conference %}
-  <p class="pub-meta">
-    <span class="tag tag-conference">Conference</span>
-    {% if c.venue %}<span class="pub-venue">{{ c.venue | escape }}</span>{% endif %}
-    {% if c.detail %}<span class="muted">&middot; {{ c.detail | escape }}</span>{% endif %}
-    {% for l in c.links %}<a class="pub-link" href="{% if l.url contains '://' %}{{ l.url }}{% else %}{{ l.url | relative_url }}{% endif %}">{{ l.label | escape }}</a>{% endfor %}
-  </p>
-  {% endif %}
-  {% for a in pub.awards %}<p class="pub-award"><strong>{{ a.text | default: a | escape }}</strong>{% if a.url and a.url != "" %} <a class="pub-link" href="{{ a.url }}">{{ a.source | default: "link" | escape }}</a>{% endif %}</p>{% endfor %}
-</div>
+    <h3>
+      {% if pub.links and pub.links.size > 0 %}
+        <a class="pub-title" href="{% if first.url contains '://' %}{{ first.url | escape }}{% else %}{{ first.url | relative_url | escape }}{% endif %}">{{ pub.title | escape }}</a>
+      {% else %}
+        <span class="pub-title">{{ pub.title | escape }}</span>
+      {% endif %}
+    </h3>
+    <p class="pub-authors">{{ authors }}</p>
+    <p class="pub-meta">
+      {% if pub.venue and pub.venue != first.label %}<span class="pub-venue">{{ pub.venue | escape }}</span>{% if pub.detail %} · {% endif %}{% endif %}
+      {% if pub.detail %}{{ pub.detail | escape }}{% endif %}
+      {% for l in pub.links %}
+        <a class="pub-link" href="{% if l.url contains '://' %}{{ l.url | escape }}{% else %}{{ l.url | relative_url | escape }}{% endif %}">[{% if l.label == 'pdf' %}PDF{% else %}{{ l.label | escape }}{% endif %}]</a>
+      {% endfor %}
+    </p>
+    {% if pub.conference %}
+      {% assign c = pub.conference %}
+      <p class="pub-meta">
+        <span class="edition-label">Conference version</span>
+        {% if c.venue %}<span class="pub-venue">{{ c.venue | escape }}</span>{% if c.detail %} · {% endif %}{% endif %}
+        {% if c.detail %}{{ c.detail | escape }}{% endif %}
+        {% for l in c.links %}
+          <a class="pub-link" href="{% if l.url contains '://' %}{{ l.url | escape }}{% else %}{{ l.url | relative_url | escape }}{% endif %}">[{% if l.label == 'pdf' %}PDF{% else %}{{ l.label | escape }}{% endif %}]</a>
+        {% endfor %}
+      </p>
+    {% endif %}
+    {% for a in pub.awards %}
+      <p class="pub-award"><strong>{{ a.text | default: a | escape }}</strong>{% if a.url and a.url != '' %} <a class="pub-link" href="{{ a.url | escape }}">[{{ a.source | default: "source" | escape }}]</a>{% endif %}</p>
+    {% endfor %}
+  </div>
 </article>

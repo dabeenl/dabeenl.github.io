@@ -9,6 +9,11 @@ description: "The Optimization and Algorithms Lab: students and alumni of Dabeen
   <div>
     <h1>{{ p.lab_name | default: "Group" }}</h1>
     <p class="muted lead">{{ p.group_intro }}</p>
+    <nav class="section-links" aria-label="Group sections">
+      <a href="#current-members">Current members</a>
+      <a href="#alumni">Alumni</a>
+      {% if site.data.collaborators %}<a href="#collaborators">Collaborators</a>{% endif %}
+    </nav>
   </div>
 </section>
 
@@ -32,21 +37,21 @@ description: "The Optimization and Algorithms Lab: students and alumni of Dabeen
 {% endif %}
 
 <section class="section">
-  <h2>Current members <span class="count">{{ site.data.members.size }}</span></h2>
+  <h2 id="current-members">Current members <span class="count">{{ site.data.members.size }}</span></h2>
   <div class="member-grid">
   {% for m in site.data.members %}{% include member-card.html member=m %}{% endfor %}
   </div>
 </section>
 
 <section class="section">
-  <h2>Alumni <span class="count">{{ site.data.alumni.size }}</span></h2>
+  <h2 id="alumni">Alumni <span class="count">{{ site.data.alumni.size }}</span></h2>
   <div class="alumni-grid">
   {% for a in site.data.alumni %}
     <div class="alumni-row">
       <div class="alumni-text">
         {% if a.homepage and a.homepage != "" %}<a class="alumni-name" href="{{ a.homepage }}">{{ a.name }}</a>{% else %}<span class="alumni-name">{{ a.name }}</span>{% endif %}
         <span class="muted">{{ a.role }}, {{ a.affiliation }}, {{ a.years }}</span>
-        {% if a.now and a.now != "" %}<span class="muted alumni-now">now {{ a.now }}</span>{% endif %}
+        {% if a.now and a.now != "" %}<span class="muted alumni-now">Now {{ a.now }}</span>{% endif %}
       </div>
     </div>
   {% endfor %}
@@ -55,7 +60,7 @@ description: "The Optimization and Algorithms Lab: students and alumni of Dabeen
 
 {% if site.data.collaborators %}
 <section class="section">
-  <h2>Collaborators</h2>
+  <h2 id="collaborators">Collaborators</h2>
   <p class="collaborators">{% for c in site.data.collaborators %}{% if c.url and c.url != "" %}<a href="{{ c.url }}">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
 </section>
 {% endif %}
