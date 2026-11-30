@@ -1,6 +1,6 @@
 {%- assign pub = include.pub -%}
 {%- assign authors = pub.authors | escape -%}
-{%- assign first = pub.links.first -%}
+{%- assign link_labels = pub.links | map: 'label' -%}
 {%- assign group_authors = site.data.members | concat: site.data.alumni -%}
 {%- for m in group_authors -%}
   {%- assign name = m.name | escape -%}
@@ -10,16 +10,10 @@
 <article class="pub{% if include.num %} pub-numbered{% endif %}" data-type="{{ pub.type }}" data-year="{{ pub.year }}"{% if pub.conference %} data-conference="true"{% endif %}>
   {% if include.num %}<span class="pub-num">{{ include.num }}.</span>{% endif %}
   <div class="pub-body">
-    <h3>
-      {% if pub.links and pub.links.size > 0 %}
-        <a class="pub-title" href="{% if first.url contains '://' %}{{ first.url | escape }}{% else %}{{ first.url | relative_url | escape }}{% endif %}">{{ pub.title | escape }}</a>
-      {% else %}
-        <span class="pub-title">{{ pub.title | escape }}</span>
-      {% endif %}
-    </h3>
+    <h3 class="pub-title">{{ pub.title | escape }}</h3>
     <p class="pub-authors">{{ authors }}</p>
     <p class="pub-meta">
-      {% if pub.venue and pub.venue != first.label %}<span class="pub-venue">{{ pub.venue | escape }}</span>{% if pub.detail %} · {% endif %}{% endif %}
+      {% if pub.venue %}{% unless link_labels contains pub.venue %}<span class="pub-venue">{{ pub.venue | escape }}</span>{% if pub.detail %} · {% endif %}{% endunless %}{% endif %}
       {% if pub.detail %}{{ pub.detail | escape }}{% endif %}
       {% for l in pub.links %}
         <a class="pub-link" href="{% if l.url contains '://' %}{{ l.url | escape }}{% else %}{{ l.url | relative_url | escape }}{% endif %}">[{% if l.label == 'pdf' %}PDF{% else %}{{ l.label | escape }}{% endif %}]</a>

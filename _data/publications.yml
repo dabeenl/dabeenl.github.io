@@ -7,7 +7,8 @@
 #   type:     preprint | conference | journal   (drives the chip and the filter buttons)
 #   venue:    short bold name, e.g. "ICML 2026" or "Mathematical Programming"
 #   detail:   optional grey text after the venue (full name, volume/pages, awards)
-#   links:    list of {label, url}; the first one is used as the title link.
+#   links:    list of {label, url} in display order: published version, arXiv,
+#             OpenReview, then other resources. Include only available links.
 #             Local files are written as "/file.pdf" (they live at the repository root).
 #   featured: true  → shown under "Recent papers" on the Home page (first five)
 #   conference: optional {venue, detail, links} for a conference version of a journal paper;
@@ -105,6 +106,8 @@
   links:
     - label: arXiv
       url: "https://arxiv.org/abs/2606.09668"
+    - label: OpenReview
+      url: "https://openreview.net/forum?id=aaW5WlCQsj"
 
 - title: "Learning weakly communicating average-reward CMDPs: strong duality and improved regret"
   authors: "Kihyun Yu, Beomhan Baek, Dabeen Lee*"
@@ -116,6 +119,8 @@
   links:
     - label: arXiv
       url: "https://arxiv.org/abs/2605.11586"
+    - label: OpenReview
+      url: "https://openreview.net/forum?id=btbkA2Bbqu"
 
 - title: "Logistic bandits with Õ(√dT) regret without context diversity assumptions"
   authors: "Seoungbin Bae, Dabeen Lee*"
@@ -127,6 +132,8 @@
   links:
     - label: arXiv
       url: "https://arxiv.org/abs/2604.22161"
+    - label: OpenReview
+      url: "https://openreview.net/forum?id=TVCHVTTBhf"
 
 - title: "Near-optimal primal-dual algorithm for learning linear mixture CMDPs with adversarial rewards"
   authors: "Kihyun Yu, Seoungbin Bae, Dabeen Lee*"
@@ -147,8 +154,12 @@
   detail: International Conference on Machine Learning
   featured: true
   links:
+    - label: PMLR
+      url: "https://proceedings.mlr.press/v306/bae26a.html"
     - label: arXiv
       url: "https://arxiv.org/abs/2505.02069"
+    - label: OpenReview
+      url: "https://openreview.net/forum?id=vT5PBMLBvx"
 
 - title: "Queue length regret bounds for contextual queueing bandits"
   authors: "Seoungbin Bae, Garyeong Kang, Dabeen Lee*"
@@ -157,8 +168,12 @@
   venue: ICLR 2026
   detail: International Conference on Learning Representations
   links:
+    - label: Proceedings
+      url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/f95c8211a53b82de1f6750b8eb270dc2-Abstract-Conference.html"
     - label: arXiv
       url: "https://arxiv.org/abs/2601.19300"
+    - label: OpenReview
+      url: "https://openreview.net/forum?id=bBPOcj5dOg"
 
 - title: "Primal–dual policy optimization for linear CMDPs with adversarial losses"
   authors: "Kihyun Yu, Seoungbin Bae, Dabeen Lee*"
@@ -167,6 +182,10 @@
   venue: ICLR 2026
   detail: International Conference on Learning Representations
   links:
+    - label: Proceedings
+      url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/51f547584cd1fcb87114ea022822a60d-Abstract-Conference.html"
+    - label: arXiv
+      url: "https://arxiv.org/abs/2605.11535"
     - label: OpenReview
       url: "https://openreview.net/forum?id=baP3Dw7bWO"
 
@@ -181,6 +200,8 @@
       url: "https://www.informs.org/Recognizing-Excellence/INFORMS-Prizes/Undergraduate-Operations-Research-Prize"
       source: INFORMS
   links:
+    - label: Journal
+      url: "https://doi.org/10.1007/s10107-024-02157-1"
     - label: arXiv
       url: "https://arxiv.org/abs/2311.09738"
 
@@ -191,6 +212,8 @@
   venue: Mathematical Programming
   detail: "213 (2025) 823–861"
   links:
+    - label: Journal
+      url: "https://doi.org/10.1007/s10107-024-02155-3"
     - label: arXiv
       url: "https://arxiv.org/abs/2306.03613"
 
@@ -201,11 +224,16 @@
   venue: Reinforcement Learning Journal
   detail: "6 (2025) 493–546"
   links:
-    - label: paper
-      url: "https://rlj.cs.umass.edu/2025/papers/Paper41.html"
+    - label: Journal
+      url: "https://rlj.org/papers/yu2025improved"
+    - label: arXiv
+      url: "https://arxiv.org/abs/2410.10158"
   conference:
     venue: RLC 2025
     detail: Reinforcement Learning Conference
+    links:
+      - label: OpenReview
+        url: "https://openreview.net/forum?id=BPxwJHC2Rw"
 
 - title: "An optimistic algorithm for online CMDPs with anytime adversarial constraints"
   authors: "Jiahui Zhu, Kihyun Yu, Dabeen Lee, Xin Liu, Honghao Wei"
@@ -214,8 +242,12 @@
   venue: ICML 2025
   detail: International Conference on Machine Learning
   links:
+    - label: PMLR
+      url: "https://proceedings.mlr.press/v267/zhu25ab.html"
     - label: arXiv
       url: "https://arxiv.org/abs/2505.21841"
+    - label: OpenReview
+      url: "https://openreview.net/forum?id=fFgiXamW8E"
 
 - title: "Reinforcement learning for infinite-horizon average-reward linear MDPs via approximation by discounted-reward MDPs"
   authors: "Kihyuk Hong, Woojin Chae, Yufan Zhang, Dabeen Lee, Ambuj Tewari"
@@ -224,8 +256,12 @@
   venue: AISTATS 2025
   detail: International Conference on Artificial Intelligence and Statistics
   links:
-    - label: paper
+    - label: PMLR
       url: "https://proceedings.mlr.press/v258/hong25a.html"
+    - label: arXiv
+      url: "https://arxiv.org/abs/2405.15050"
+    - label: OpenReview
+      url: "https://openreview.net/forum?id=yNeoBG7WOP"
 
 - title: "Learning infinite-horizon average-reward linear mixture MDPs of bounded span"
   authors: "Woojin Chae, Kihyuk Hong, Yufan Zhang, Ambuj Tewari, Dabeen Lee*"
@@ -234,8 +270,12 @@
   venue: AISTATS 2025
   detail: International Conference on Artificial Intelligence and Statistics
   links:
-    - label: paper
+    - label: PMLR
       url: "https://proceedings.mlr.press/v258/chae25a.html"
+    - label: arXiv
+      url: "https://arxiv.org/abs/2410.14992"
+    - label: OpenReview
+      url: "https://openreview.net/forum?id=u1ZmPMu3yD"
 
 - title: "Infinite-horizon reinforcement learning with multinomial logit function approximation"
   authors: "Jaehyun Park, Junyeop Kwon, Dabeen Lee*"
@@ -244,8 +284,12 @@
   venue: AISTATS 2025
   detail: International Conference on Artificial Intelligence and Statistics
   links:
-    - label: paper
+    - label: PMLR
       url: "https://proceedings.mlr.press/v258/park25a.html"
+    - label: arXiv
+      url: "https://arxiv.org/abs/2406.13633"
+    - label: OpenReview
+      url: "https://openreview.net/forum?id=lgnGyZYcDM"
 
 - title: "Conic mixed-binary sets: convex hull characterizations and applications"
   authors: "Fatma Kılınç-Karzan, Simge Küçükyavuz, Dabeen Lee*, Soroosh Shafieezadeh-Abadeh (α–β)"
@@ -254,6 +298,8 @@
   venue: Operations Research
   detail: "73(1) (2025) 251–269"
   links:
+    - label: Journal
+      url: "https://doi.org/10.1287/opre.2020.0827"
     - label: arXiv
       url: "https://arxiv.org/abs/2012.14698"
 
@@ -264,8 +310,10 @@
   venue: Journal of Machine Learning Research
   detail: "25(416) (2024) 1–69"
   links:
-    - label: paper
-      url: "http://jmlr.org/papers/v25/23-1630.html"
+    - label: Journal
+      url: "https://jmlr.org/papers/v25/23-1630.html"
+    - label: arXiv
+      url: "https://arxiv.org/abs/2312.04312"
 
 - title: "Parameter-free algorithms for performative regret minimization under decision-dependent distributions"
   authors: "Sungwoo Park, Junyeop Kwon, Byeongnoh Kim, Suhyun Chae, Jeeyong Lee, Dabeen Lee*"
@@ -284,6 +332,8 @@
   venue: INFORMS Journal on Optimization
   detail: "5(2) (2023) 211–232"
   links:
+    - label: Journal
+      url: "https://doi.org/10.1287/ijoo.2022.0083"
     - label: arXiv
       url: "https://arxiv.org/abs/2007.06750"
 
@@ -294,6 +344,8 @@
   venue: INFORMS Journal on Optimization
   detail: "5(1) (2023) 27–67"
   links:
+    - label: Journal
+      url: "https://doi.org/10.1287/ijoo.2022.0075"
     - label: arXiv
       url: "https://arxiv.org/abs/2012.15194"
 
@@ -304,6 +356,8 @@
   venue: Mathematical Programming
   detail: "196 (2022) 641–672"
   links:
+    - label: Journal
+      url: "https://doi.org/10.1007/s10107-020-01605-y"
     - label: arXiv
       url: "https://arxiv.org/abs/2003.12685"
 
@@ -314,6 +368,8 @@
   venue: Mathematical Programming
   detail: "195 (2022) 283–326"
   links:
+    - label: Journal
+      url: "https://doi.org/10.1007/s10107-021-01688-1"
     - label: arXiv
       url: "https://arxiv.org/abs/1910.01353"
 
@@ -324,12 +380,16 @@
   venue: Mathematical Programming
   detail: "192 (2022) 149–175"
   links:
+    - label: Journal
+      url: "https://doi.org/10.1007/s10107-021-01697-0"
     - label: arXiv
       url: "https://arxiv.org/abs/2007.04880"
   conference:
     venue: IPCO 2020
     detail: "Integer Programming and Combinatorial Optimization, LNCS 12125 (2020) 117–129"
     links:
+      - label: Proceedings
+        url: "https://doi.org/10.1007/978-3-030-45771-6_10"
       - label: pdf
         url: /scg-IPCO.pdf
 
@@ -340,6 +400,8 @@
   venue: Mathematical Programming
   detail: "192 (2022) 29–50"
   links:
+    - label: Journal
+      url: "https://doi.org/10.1007/s10107-020-01587-x"
     - label: arXiv
       url: "https://arxiv.org/abs/1912.00614"
     - label: erratum
@@ -348,6 +410,8 @@
     venue: IPCO 2020
     detail: "Integer Programming and Combinatorial Optimization, LNCS 12125 (2020) 1–12"
     links:
+      - label: Proceedings
+        url: "https://doi.org/10.1007/978-3-030-45771-6_1"
       - label: pdf
         url: /kwise-IPCO.pdf
 
@@ -358,8 +422,12 @@
   venue: NeurIPS 2021
   detail: "Conference on Neural Information Processing Systems 34 (2021) 19375–19384"
   links:
-    - label: paper
-      url: "https://openreview.net/pdf?id=B_jLF98u13"
+    - label: Proceedings
+      url: "https://proceedings.neurips.cc/paper/2021/hash/a19744e268754fb0148b017647355b7b-Abstract.html"
+    - label: arXiv
+      url: "https://arxiv.org/abs/2105.13655"
+    - label: OpenReview
+      url: "https://openreview.net/forum?id=B_jLF98u13"
 
 - title: "Generalized Chvátal-Gomory closures for integer programs with bounds on variables"
   authors: "Sanjeeb Dash, Oktay Günlük, Dabeen Lee* (α–β)"
@@ -368,6 +436,8 @@
   venue: Mathematical Programming
   detail: "190 (2021) 393–425"
   links:
+    - label: Journal
+      url: "https://doi.org/10.1007/s10107-020-01539-5"
     - label: pdf
       url: /scg.pdf
 
@@ -378,6 +448,8 @@
   venue: Mathematics of Operations Research
   detail: "46 (2021) 82–114"
   links:
+    - label: Journal
+      url: "https://doi.org/10.1287/moor.2019.1048"
     - label: pdf
       url: /resistant.pdf
 
@@ -388,6 +460,8 @@
   venue: Combinatorica
   detail: "40 (2020) 605–623"
   links:
+    - label: Journal
+      url: "https://doi.org/10.1007/s00493-020-4076-2"
     - label: pdf
       url: /int_rest.pdf
 
@@ -398,6 +472,8 @@
   venue: Journal of Combinatorial Theory B
   detail: "142 (2020) 144–209"
   links:
+    - label: Journal
+      url: "https://doi.org/10.1016/j.jctb.2019.10.002"
     - label: pdf
       url: /cuboids.pdf
 
@@ -408,6 +484,8 @@
   venue: Mathematical Programming
   detail: "179 (2020) 21–46"
   links:
+    - label: Journal
+      url: "https://doi.org/10.1007/s10107-018-1317-x"
     - label: pdf
       url: /ChvatalRank1.pdf
 
@@ -418,6 +496,8 @@
   venue: IPCO 2019
   detail: "Integer Programming and Combinatorial Optimization, LNCS 11480 (2019) 1–12"
   links:
+    - label: Proceedings
+      url: "https://link.springer.com/chapter/10.1007/978-3-030-17953-3_1"
     - label: pdf
       url: /ISBC.pdf
 
@@ -428,6 +508,8 @@
   venue: Discrete Optimization
   detail: "32 (2019) 11–18"
   links:
+    - label: Journal
+      url: "https://doi.org/10.1016/j.disopt.2018.10.003"
     - label: pdf
       url: /EmptySplitClosure.pdf
 
@@ -438,6 +520,8 @@
   venue: Journal of Combinatorial Theory B
   detail: "136 (2019) 193–203"
   links:
+    - label: Journal
+      url: "https://doi.org/10.1016/j.jctb.2018.10.006"
     - label: pdf
       url: /odd_holes.pdf
 
@@ -455,11 +539,15 @@
       url: "https://www.cmu.edu/tepper/programs/phd/student-awards"
       source: Tepper
   links:
+    - label: Journal
+      url: "https://doi.org/10.1007/s10107-017-1226-4"
     - label: pdf
       url: /ChvatalRank.pdf
   conference:
     venue: IPCO 2016
     detail: "Integer Programming and Combinatorial Optimization, LNCS 9682 (2016) 300–311"
     links:
+      - label: Proceedings
+        url: "https://doi.org/10.1007/978-3-319-33461-5_25"
       - label: pdf
         url: /ChvatalRankIPCO.pdf

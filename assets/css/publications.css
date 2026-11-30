@@ -20,21 +20,11 @@
   font-variant-numeric: tabular-nums;
 }
 .pub-body { min-width: 0; }
-.pub-body h3 {
+.pub-body .pub-title {
   margin: 0;
   font: 600 1.0625rem/1.35 var(--font-body);
   letter-spacing: -.008em;
-}
-.pub-body .pub-title {
-  font: inherit;
   color: var(--ink);
-  text-decoration: none;
-}
-.pub-body a.pub-title:hover,
-.pub-body a.pub-title:focus-visible {
-  color: var(--accent);
-  text-decoration: underline;
-  text-underline-offset: .15em;
 }
 .pub-body p { margin: .22rem 0 0; }
 .pub-authors { font-size: 1rem; line-height: 1.4; }
