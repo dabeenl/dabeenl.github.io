@@ -153,12 +153,12 @@
 }
 .paper-filters button {
   min-height: 2.65rem;
+  white-space: nowrap;
   border-bottom: 2px solid transparent;
 }
 .paper-filters button[aria-pressed="true"] {
   border-bottom-color: var(--accent);
   color: var(--accent);
-  font-weight: 700;
 }
 .paper-filters button:hover, #paper-reset:hover { color: var(--accent); }
 .paper-feedback {
@@ -191,7 +191,7 @@
   text-wrap: balance;
 }
 .pub-section .pub { border: 0; }
-.pub-section .pub-list > .pub:first-child,
+.pub-section .pub-list > :nth-child(1 of .pub:not([hidden])),
 .pub-section > .pub { padding-top: .2rem; }
 
 @media (max-width: 760px) {
