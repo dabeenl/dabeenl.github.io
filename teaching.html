@@ -20,8 +20,7 @@ description: "Courses taught by Dabeen Lee at Seoul National University and KAIS
       {% if c.figure and c.figure != "" %}<div class="thumb">{% include figures/{{ c.figure }}.svg %}</div>{% endif %}
       <div class="course-text">
         <span class="course-code">{{ c.code }}</span>
-        <h3 class="row-title">{% if c.url and c.url != "" %}<a href="{{ c.url | relative_url }}">{{ c.title | escape }}</a>{% else %}{{ c.title | escape }}{% endif %}</h3>
-        {% if c.offerings %}
+        <h3 class="row-title">{{ c.title | escape }}</h3>
         <ul class="offerings">
           {% for o in c.offerings %}
           <li>
@@ -32,9 +31,16 @@ description: "Courses taught by Dabeen Lee at Seoul National University and KAIS
             {% endif %}
             {% if o.topic %}<span>{{ o.topic | escape }}</span>{% endif %}
           </li>
+          {% else %}
+          <li>
+            {% if c.url and c.url != "" %}
+              <a class="offering-term" href="{{ c.url | relative_url }}" aria-label="{{ c.title | escape }}, {{ c.terms | escape }}">{{ c.terms | escape }}</a>
+            {% else %}
+              <span class="offering-term">{{ c.terms | escape }}</span>
+            {% endif %}
+          </li>
           {% endfor %}
         </ul>
-        {% else %}<span class="muted">{{ c.terms | escape }}</span>{% endif %}
       </div>
     </article>
   {% endfor %}
