@@ -194,7 +194,7 @@
   year: 2025
   type: journal
   venue: Mathematical Programming
-  detail: "213 (2025) 473–516"
+  detail: "213 (2025) 907–940"
   awards:
     - text: "Honorable Mention, INFORMS Undergraduate Operations Research Prize, 2024"
       url: "https://www.informs.org/Recognizing-Excellence/INFORMS-Prizes/Undergraduate-Operations-Research-Prize"
@@ -217,7 +217,7 @@
     - label: arXiv
       url: "https://arxiv.org/abs/2306.03613"
 
-- title: "Improved regret bound for safe reinforcement learning via tighter cost pessimism reward optimism"
+- title: "Improved regret bound for safe reinforcement learning via tighter cost pessimism and reward optimism"
   authors: "Kihyun Yu, Duksang Lee, William Overman, Dabeen Lee*"
   year: 2025
   type: journal

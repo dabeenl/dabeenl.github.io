@@ -1,0 +1,16 @@
+{%- assign edition = include.edition -%}
+{%- assign labels = edition.links | map: 'label' -%}
+<div class="pub-meta" data-short-venue="{{ site.data.venue_abbreviations[edition.venue] | default: edition.venue | escape }}">
+  <span class="pub-citation">
+    {% if include.conference %}<span class="edition-label">Conference version</span>{% endif %}
+    {% if edition.venue %}{% unless labels contains edition.venue %}<span class="pub-venue">{{ edition.venue | escape }}</span>{% if edition.detail %} · {% endif %}{% endunless %}{% endif %}
+    {{ edition.detail | escape }}
+  </span>
+  {% if edition.links.size > 0 %}
+    <span class="pub-resources">
+      {% for link in edition.links %}
+        <a class="pub-link" href="{% if link.url contains '://' %}{{ link.url | escape }}{% else %}{{ link.url | relative_url | escape }}{% endif %}">[{% if link.label == 'pdf' %}PDF{% else %}{{ link.label | escape }}{% endif %}]</a>
+      {% endfor %}
+    </span>
+  {% endif %}
+</div>

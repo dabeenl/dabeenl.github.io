@@ -43,6 +43,52 @@
 }
 .pub-meta .pub-venue { font-style: italic; font-weight: 400; }
 .pub-meta .edition-label { margin-right: .35em; }
+.pub-body .pub-meta {
+  margin-top: .22rem;
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .15em .4em;
+}
+.pub-resources {
+  display: inline-flex;
+  align-items: baseline;
+  gap: .35em;
+  white-space: nowrap;
+}
+.pub-resources .pub-link { margin: 0; }
+.pub-body .pub-meta.measured {
+  display: grid;
+  grid-template-columns: minmax(0, max-content) max-content;
+  justify-content: start;
+}
+.measured > .pub-citation { white-space: nowrap; overflow: hidden; }
+.measured > .pub-resources { grid-area: 1 / 2; }
+.citation-toggle { display: none; }
+.compact-citation > .citation-toggle {
+  display: inline-flex;
+  align-items: baseline;
+  gap: .25em;
+  min-width: 0;
+  grid-area: 1 / 1;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.citation-toggle span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.citation-toggle::after { content: '▾'; font-size: .7em; }
+.citation-toggle[aria-expanded="true"]::after { content: '▴'; }
+.compact-citation > .pub-citation { display: none; }
+.compact-citation > .citation-toggle[aria-expanded="true"] ~ .pub-citation {
+  display: block;
+  grid-column: 1 / -1;
+  grid-row: 2;
+  white-space: normal;
+  overflow: visible;
+}
 .pub-link {
   display: inline-block;
   margin-left: .15em;
@@ -154,4 +200,14 @@
   .pub-section { display: block; margin-top: 1.75rem; }
   .pub-section h2 { margin-bottom: 1rem; }
   .pub-numbered { grid-template-columns: 1.6rem minmax(0, 1fr); gap: .35rem; }
+}
+@media (max-width: 25rem) {
+  .pub-numbered .pub-meta { margin-inline-start: -1.95rem; }
+  .pub-body .pub-meta { font-size: .875rem; }
+}
+@media (max-width: 21rem) {
+  .pub-numbered .pub-meta { margin-inline: -2.55rem -.7rem; }
+  .pub-body .pub-meta { column-gap: .2em; }
+  .pub-resources { gap: .12em; }
+  .compact-citation > .citation-toggle { gap: .1em; }
 }

@@ -1,6 +1,5 @@
 {%- assign pub = include.pub -%}
 {%- assign authors = pub.authors | escape -%}
-{%- assign link_labels = pub.links | map: 'label' -%}
 {%- assign group_authors = site.data.members | concat: site.data.alumni -%}
 {%- for m in group_authors -%}
   {%- assign name = m.name | escape -%}
@@ -12,24 +11,8 @@
   <div class="pub-body">
     <h3 class="pub-title">{{ pub.title | escape }}</h3>
     <p class="pub-authors">{{ authors }}</p>
-    <p class="pub-meta">
-      {% if pub.venue %}{% unless link_labels contains pub.venue %}<span class="pub-venue">{{ pub.venue | escape }}</span>{% if pub.detail %} · {% endif %}{% endunless %}{% endif %}
-      {% if pub.detail %}{{ pub.detail | escape }}{% endif %}
-      {% for l in pub.links %}
-        <a class="pub-link" href="{% if l.url contains '://' %}{{ l.url | escape }}{% else %}{{ l.url | relative_url | escape }}{% endif %}">[{% if l.label == 'pdf' %}PDF{% else %}{{ l.label | escape }}{% endif %}]</a>
-      {% endfor %}
-    </p>
-    {% if pub.conference %}
-      {% assign c = pub.conference %}
-      <p class="pub-meta">
-        <span class="edition-label">Conference version</span>
-        {% if c.venue %}<span class="pub-venue">{{ c.venue | escape }}</span>{% if c.detail %} · {% endif %}{% endif %}
-        {% if c.detail %}{{ c.detail | escape }}{% endif %}
-        {% for l in c.links %}
-          <a class="pub-link" href="{% if l.url contains '://' %}{{ l.url | escape }}{% else %}{{ l.url | relative_url | escape }}{% endif %}">[{% if l.label == 'pdf' %}PDF{% else %}{{ l.label | escape }}{% endif %}]</a>
-        {% endfor %}
-      </p>
-    {% endif %}
+    {% include publication-edition.html edition=pub %}
+    {% if pub.conference %}{% include publication-edition.html edition=pub.conference conference=true %}{% endif %}
     {% for a in pub.awards %}
       <p class="pub-award"><strong>{{ a.text | default: a | escape }}</strong>{% if a.url and a.url != '' %} <a class="pub-link" href="{{ a.url | escape }}">[{{ a.source | default: "source" | escape }}]</a>{% endif %}</p>
     {% endfor %}

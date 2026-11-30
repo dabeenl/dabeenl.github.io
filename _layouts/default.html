@@ -10,5 +10,8 @@
 {{ content }}
 </main>
 {% include footer.html %}
+{% if page.layout == 'home' or page.url == '/publications/' %}
+<script src="{{ '/assets/js/publication-citations.js' | relative_url }}" defer></script>
+{% endif %}
 </body>
 </html>
