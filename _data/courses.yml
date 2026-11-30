@@ -8,9 +8,6 @@
       title: Mathematical Algorithms II
       figure: ma1407
       offerings:
-        - term: Fall 2026
-          topic: Mathematical Foundations of Modern Artificial Intelligence
-          url: /MA1407_2026
         - term: Fall 2025
           topic: Design and Analysis of Algorithms and Optimization Methods
           url: /MA1407
