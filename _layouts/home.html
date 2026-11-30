@@ -67,25 +67,18 @@ layout: default
   {% endif %}
 </div>
 
-<section class="home-section home-affiliations" aria-labelledby="affiliations">
-  <div class="home-heading"><h2 id="affiliations">Affiliations and research group</h2></div>
-  <div class="home-columns">
-    {% if profile.affiliations.size > 0 %}
-    <ul>{% for affiliation in profile.affiliations %}<li>{{ affiliation | escape }}</li>{% endfor %}</ul>
-    {% endif %}
-    <div>
-      <h3><a href="{{ '/group/' | relative_url }}">{{ profile.lab_name | default: 'Research group' | escape }}</a></h3>
-      <p>{{ site.data.members.size }} members at {{ profile.group_affiliations | escape }}.</p>
-      {% if profile.recruiting_short and profile.recruiting_short != "" %}
-        <h3>Prospective students</h3>
-        {{ profile.recruiting_short | markdownify }}
-        <a href="{{ '/group/#prospective' | relative_url }}">How to apply</a>
-      {% endif %}
-      {% assign profile_urls = 'scholar,arxiv,dblp,github' | split: ',' %}
-      {% assign profile_labels = 'Google Scholar,arXiv,DBLP,GitHub' | split: ',' %}
-      {% for key in profile_urls %}{% if profile[key] and profile[key] != "" %}
-        <a class="profile-network" href="{{ profile[key] | escape }}">{{ profile_labels[forloop.index0] }}</a>
-      {% endif %}{% endfor %}
-    </div>
-  </div>
+<section class="home-section home-group" aria-labelledby="research-group">
+  <div class="home-heading"><h2 id="research-group">Research group</h2></div>
+  <h3><a href="{{ '/group/' | relative_url }}">{{ profile.lab_name | default: 'Research group' | escape }}</a></h3>
+  <p>{{ site.data.members.size }} members at {{ profile.group_affiliations | escape }}.</p>
+  {% if profile.recruiting_short and profile.recruiting_short != "" %}
+    <h3>Prospective students</h3>
+    {{ profile.recruiting_short | markdownify }}
+    <a href="{{ '/group/#prospective' | relative_url }}">How to apply</a>
+  {% endif %}
+  {% assign profile_urls = 'scholar,arxiv,dblp,github' | split: ',' %}
+  {% assign profile_labels = 'Google Scholar,arXiv,DBLP,GitHub' | split: ',' %}
+  {% for key in profile_urls %}{% if profile[key] and profile[key] != "" %}
+    <a class="profile-network" href="{{ profile[key] | escape }}">{{ profile_labels[forloop.index0] }}</a>
+  {% endif %}{% endfor %}
 </section>
