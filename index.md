@@ -53,8 +53,8 @@ themes:
 #### Carnegie Mellon University <span class="bio-years">2014–2019</span>
 
 - Ph.D. in [Algorithms, Combinatorics, and Optimization (ACO)](https://aco.math.cmu.edu/)
-- Operations Research group, [Tepper School of Business](https://www.cmu.edu/tepper/programs/phd/joint-phd-programs/algorithms-combinatorics-and-optimization)
 - ACO is jointly offered by the Tepper School of Business, the School of Computer Science, and the Department of Mathematical Sciences.
+- Operations Research group, [Tepper School of Business](https://www.cmu.edu/tepper/programs/phd/joint-phd-programs/algorithms-combinatorics-and-optimization)
 
 #### [POSTECH](https://www.postech.ac.kr/eng/) <span class="bio-years">2010–2014</span>
 
