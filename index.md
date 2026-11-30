@@ -54,7 +54,7 @@ themes:
 
 - Ph.D. in [Algorithms, Combinatorics, and Optimization (ACO)](https://aco.math.cmu.edu/)
 - Operations Research group, [Tepper School of Business](https://www.cmu.edu/tepper/programs/phd/joint-phd-programs/algorithms-combinatorics-and-optimization)
-- ACO jointly offered by Tepper, Computer Science, and Mathematical Sciences
+- ACO is jointly offered by the Tepper School of Business, the School of Computer Science, and the Department of Mathematical Sciences.
 
 #### [POSTECH](https://www.postech.ac.kr/eng/) <span class="bio-years">2010–2014</span>
 
