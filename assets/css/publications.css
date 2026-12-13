@@ -89,6 +89,10 @@
   white-space: normal;
   overflow: visible;
 }
+/* Keep the venue in the title column and wrap links below it when needed. */
+.pub-numbered .pub-meta.compact-citation { display: flex; }
+.pub-numbered .compact-citation > .pub-citation { order: 1; flex-basis: 100%; }
+.pub-numbered .pub-resources { flex-wrap: wrap; }
 .pub-link {
   display: inline-block;
   margin-left: .15em;
@@ -202,11 +206,9 @@
   .pub-numbered { grid-template-columns: 1.6rem minmax(0, 1fr); gap: .35rem; }
 }
 @media (max-width: 25rem) {
-  .pub-numbered .pub-meta { margin-inline-start: -1.95rem; }
   .pub-body .pub-meta { font-size: .875rem; }
 }
 @media (max-width: 21rem) {
-  .pub-numbered .pub-meta { margin-inline: -2.55rem -.7rem; }
   .pub-body .pub-meta { column-gap: .2em; }
   .pub-resources { gap: .12em; }
   .compact-citation > .citation-toggle { gap: .1em; }
