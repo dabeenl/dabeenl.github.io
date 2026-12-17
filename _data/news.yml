@@ -6,6 +6,8 @@
     - "[Average-reward CMDPs via state augmentation](https://arxiv.org/abs/2609.39093)"
     - "[Nonpreemptive scheduling with context-dependent service rates](https://arxiv.org/abs/2609.37660)"
     - "[Routing and scheduling LLMs from user retrials](https://arxiv.org/abs/2602.02061)"
+    - "Improved dimension dependence for logistic bandits via secant estimation"
+    - "Solver-label-free pretraining for in-context primal solution prediction in ILPs"
 - label: November 2026 · Talks
   bullets:
     - "Constrained online learning at GIST"

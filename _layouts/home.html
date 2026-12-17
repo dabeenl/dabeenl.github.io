@@ -48,7 +48,7 @@ layout: default
     {% assign featured = site.data.publications | where: 'featured', true %}
     {% if featured.size == 0 %}{% assign featured = site.data.publications %}{% endif %}
     <div class="home-papers">
-      {% for pub in featured limit: 5 %}{% include publication.html pub=pub %}{% endfor %}
+      {% for pub in featured limit: 7 %}{% include publication.html pub=pub %}{% endfor %}
     </div>
   </section>
   {% if site.data.news.size > 0 %}
