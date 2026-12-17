@@ -18,23 +18,58 @@
 
 - title: "Learning while scheduling jobs under context-dependent service rates: an anytime rate-optimal algorithm"
   authors: "Seoungbin Bae, Dabeen Lee*"
-  year: 2026
-  type: preprint
-  venue: arXiv
-  detail: October 2026
+  year: 2027
+  type: conference
+  venue: ICLR 2027
+  detail: International Conference on Learning Representations
+  featured: true
   links:
     - label: arXiv
       url: "https://arxiv.org/abs/2610.06006"
 
 - title: "Rate-optimal algorithm for adversarial linear CMDPs"
   authors: "Kihyun Yu, Honghao Wei, Dabeen Lee*"
-  year: 2026
-  type: preprint
-  venue: arXiv
-  detail: October 2026
+  year: 2027
+  type: conference
+  venue: ICLR 2027
+  detail: International Conference on Learning Representations
+  featured: true
   links:
     - label: arXiv
       url: "https://arxiv.org/abs/2610.00927"
+
+- title: "Learning infinite-horizon average-reward CMDPs via state augmentation"
+  authors: "Kihyun Yu, Seoungbin Bae, Dabeen Lee*"
+  year: 2027
+  type: conference
+  venue: ICLR 2027
+  detail: International Conference on Learning Representations
+  featured: true
+  links:
+    - label: arXiv
+      url: "https://arxiv.org/abs/2609.39093"
+
+- title: "Nonpreemptive scheduling while learning context-dependent service rates"
+  authors: "Wansoo Choi, Seoungbin Bae, Dabeen Lee*"
+  year: 2027
+  type: conference
+  venue: ICLR 2027
+  detail: International Conference on Learning Representations
+  featured: true
+  links:
+    - label: arXiv
+      url: "https://arxiv.org/abs/2609.37660"
+
+- title: "Learning to route and schedule LLMs from user retrials via contextual queueing bandits"
+  authors: "Seoungbin Bae, Junyoung Son, Dabeen Lee*"
+  year: 2027
+  type: conference
+  venue: ICLR 2027
+  detail: International Conference on Learning Representations
+  featured: true
+  links:
+    - label: arXiv
+      url: "https://arxiv.org/abs/2602.02061"
 
 - title: "Minimax optimal regret for causal logistic bandits with counterfactual fairness"
   authors: "Junhyuk Huh, Seoungbin Bae, Dabeen Lee*"
@@ -45,26 +80,6 @@
   links:
     - label: arXiv
       url: "https://arxiv.org/abs/2610.01377"
-
-- title: "Learning infinite-horizon average-reward CMDPs via state augmentation"
-  authors: "Kihyun Yu, Seoungbin Bae, Dabeen Lee*"
-  year: 2026
-  type: preprint
-  venue: arXiv
-  detail: September 2026
-  links:
-    - label: arXiv
-      url: "https://arxiv.org/abs/2609.39093"
-
-- title: "Nonpreemptive scheduling while learning context-dependent service rates"
-  authors: "Wansoo Choi, Seoungbin Bae, Dabeen Lee*"
-  year: 2026
-  type: preprint
-  venue: arXiv
-  detail: September 2026
-  links:
-    - label: arXiv
-      url: "https://arxiv.org/abs/2609.37660"
 
 - title: "Constrained online convex optimization without Slater's condition"
   authors: "Kihyun Yu, Junehee Lee, Dabeen Lee*"
@@ -86,23 +101,12 @@
     - label: arXiv
       url: "https://arxiv.org/abs/2605.09975"
 
-- title: "Learning to route and schedule LLMs from user retrials via contextual queueing bandits"
-  authors: "Seoungbin Bae, Junyoung Son, Dabeen Lee*"
-  year: 2026
-  type: preprint
-  venue: arXiv
-  detail: February 2026
-  links:
-    - label: arXiv
-      url: "https://arxiv.org/abs/2602.02061"
-
 - title: "Algorithm for contextual queueing bandits with rate-optimal queue length regret"
   authors: "Seoungbin Bae, Dabeen Lee*"
   year: 2026
   type: conference
   venue: NeurIPS 2026
   detail: Conference on Neural Information Processing Systems
-  featured: true
   links:
     - label: arXiv
       url: "https://arxiv.org/abs/2606.09668"
@@ -115,7 +119,6 @@
   type: conference
   venue: NeurIPS 2026
   detail: Conference on Neural Information Processing Systems
-  featured: true
   links:
     - label: arXiv
       url: "https://arxiv.org/abs/2605.11586"
@@ -128,7 +131,6 @@
   type: conference
   venue: NeurIPS 2026
   detail: Conference on Neural Information Processing Systems
-  featured: true
   links:
     - label: arXiv
       url: "https://arxiv.org/abs/2604.22161"
@@ -141,7 +143,6 @@
   type: conference
   venue: CDC 2026
   detail: IEEE Conference on Decision and Control
-  featured: true
   links:
     - label: arXiv
       url: "https://arxiv.org/abs/2603.27884"
@@ -152,7 +153,6 @@
   type: conference
   venue: ICML 2026
   detail: International Conference on Machine Learning
-  featured: true
   links:
     - label: PMLR
       url: "https://proceedings.mlr.press/v306/bae26a.html"
