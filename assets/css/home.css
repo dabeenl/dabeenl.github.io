@@ -247,7 +247,16 @@
 
 @media (max-width: 55rem) {
   .profile-intro { gap: 2rem; grid-template-columns: minmax(0, 1fr) minmax(13rem, 32%); }
-  .research-themes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem; }
+  .research-themes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  .research-theme {
+    min-width: 0;
+    padding: clamp(.875rem, 4vw, 1rem);
+    border: 1px solid var(--rule);
+    border-radius: .4rem;
+    background: var(--surface);
+    overflow-wrap: anywhere;
+  }
+  .research-theme h3 { color: var(--accent-dark); font-weight: 600; line-height: 1.2; }
 }
 
 @media (max-width: 42rem) {
@@ -261,11 +270,21 @@
   .home-heading { margin-bottom: 1rem; }
 }
 
+@media (max-width: 36rem) {
+  .research-question { margin-bottom: 1.25rem; }
+  .research-themes { grid-template-columns: minmax(0, 1fr); }
+  .research-theme {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 30%;
+    gap: .75rem;
+    align-items: center;
+  }
+  .research-theme h3 { grid-area: 1 / 1; margin: 0; font-size: 1.1875rem; text-wrap: balance; }
+  .research-diagram { grid-area: 1 / 2; }
+  .research-theme p { grid-column: 1 / -1; }
+}
+
 @media (max-width: 32rem) {
   .home-updates li { grid-template-columns: 1fr; row-gap: .12rem; }
   .home-updates time { font-size: .9rem; }
-  .research-themes { grid-template-columns: 1fr; gap: 1.3rem; }
-  .research-theme { display: flow-root; }
-  .research-diagram { float: right; width: 32%; margin: 0 0 0.35rem 0.85rem; }
-  .research-theme h3 { margin-top: 0; }
 }
