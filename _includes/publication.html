@@ -1,8 +1,11 @@
 {%- assign pub = include.pub -%}
 {%- assign authors = pub.authors | escape -%}
-{%- assign group_authors = site.data.members | concat: site.data.alumni -%}
-{%- for m in group_authors -%}
-  {%- assign name = m.name | escape -%}
+{%- assign underlined_names = site.data.members | concat: site.data.alumni | map: 'name' -%}
+{%- if pub.underline_authors -%}
+  {%- assign underlined_names = underlined_names | concat: pub.underline_authors | uniq -%}
+{%- endif -%}
+{%- for author in underlined_names -%}
+  {%- assign name = author | escape -%}
   {%- capture tag -%}<span class="member">{{ name }}</span>{%- endcapture -%}
   {%- assign authors = authors | replace: name, tag -%}
 {%- endfor -%}

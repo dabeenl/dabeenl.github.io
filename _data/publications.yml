@@ -16,8 +16,8 @@
 #   awards:   optional list of {text, url, source}; each item is shown in bold on its own line
 #             under the paper, with the url as a small "source" link next to it (url/source optional).
 
-- title: "Learning while scheduling jobs under context-dependent service rates: an anytime rate-optimal algorithm"
-  authors: "Seoungbin Bae, Dabeen Lee*"
+- title: "Nonpreemptive scheduling while learning context-dependent service rates"
+  authors: "Wansoo Choi, Seoungbin Bae, Dabeen Lee*"
   year: 2027
   type: conference
   venue: ICLR 2027
@@ -25,7 +25,7 @@
   featured: true
   links:
     - label: arXiv
-      url: "https://arxiv.org/abs/2610.06006"
+      url: "https://arxiv.org/abs/2609.37660"
 
 - title: "Rate-optimal algorithm for adversarial linear CMDPs"
   authors: "Kihyun Yu, Honghao Wei, Dabeen Lee*"
@@ -49,8 +49,8 @@
     - label: arXiv
       url: "https://arxiv.org/abs/2609.39093"
 
-- title: "Nonpreemptive scheduling while learning context-dependent service rates"
-  authors: "Wansoo Choi, Seoungbin Bae, Dabeen Lee*"
+- title: "Learning while scheduling jobs under context-dependent service rates: an anytime rate-optimal algorithm"
+  authors: "Seoungbin Bae, Dabeen Lee*"
   year: 2027
   type: conference
   venue: ICLR 2027
@@ -58,7 +58,7 @@
   featured: true
   links:
     - label: arXiv
-      url: "https://arxiv.org/abs/2609.37660"
+      url: "https://arxiv.org/abs/2610.06006"
 
 - title: "Learning to route and schedule LLMs from user retrials via contextual queueing bandits"
   authors: "Seoungbin Bae, Junyoung Son, Dabeen Lee*"
@@ -81,7 +81,8 @@
   links: []
 
 - title: "Solver-Label-Free Pretraining for In-Context Primal Solution Prediction in ILPs"
-  authors: "Sehun Lim, Inhyeok Jeong, JinWoo Kim, YOONJUN SONG, Jinsung Jeon, Dabeen Lee, Moontae Lee, Noseong Park"
+  authors: "Sehun Lim, Inhyeok Jeong, Jinwoo Kim, Yoonjun Song, Jinsung Jeon, Dabeen Lee, Moontae Lee, Noseong Park"
+  underline_authors: ["Dabeen Lee"]
   year: 2027
   type: conference
   venue: ICLR 2027

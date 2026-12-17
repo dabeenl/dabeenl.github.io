@@ -1,10 +1,10 @@
 # Keep the newest items first.
 - label: December 2026 · ICLR 2027 acceptances
   bullets:
-    - "[An anytime rate-optimal algorithm for scheduling jobs](https://arxiv.org/abs/2610.06006)"
+    - "[Nonpreemptive scheduling with context-dependent service rates](https://arxiv.org/abs/2609.37660)"
     - "[Adversarial linear CMDPs](https://arxiv.org/abs/2610.00927)"
     - "[Average-reward CMDPs via state augmentation](https://arxiv.org/abs/2609.39093)"
-    - "[Nonpreemptive scheduling with context-dependent service rates](https://arxiv.org/abs/2609.37660)"
+    - "[An anytime rate-optimal algorithm for scheduling jobs](https://arxiv.org/abs/2610.06006)"
     - "[Routing and scheduling LLMs from user retrials](https://arxiv.org/abs/2602.02061)"
     - "Improved dimension dependence for logistic bandits via secant estimation"
     - "Solver-label-free pretraining for in-context primal solution prediction in ILPs"
