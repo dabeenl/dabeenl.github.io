@@ -39,32 +39,34 @@ layout: default
   {% include research-figures.html %}
 </section>
 
-<div class="home-recent">
-  <section class="home-section" id="recent-publications" aria-labelledby="recent-papers">
-    <div class="home-heading">
-      <h2 id="recent-papers">Recent publications</h2>
-      <a href="{{ '/publications/' | relative_url }}">All publications</a>
-    </div>
-    {% assign featured = site.data.publications | where: 'featured', true %}
-    {% if featured.size == 0 %}{% assign featured = site.data.publications %}{% endif %}
-    <div class="home-papers">
-      {% for pub in featured limit: 7 %}{% include publication.html pub=pub %}{% endfor %}
-      <p class="bibliography-key">* Corresponding author &nbsp;·&nbsp; † Equal contribution</p>
-    </div>
-  </section>
-  {% if site.data.news.size > 0 %}
-  <div class="home-section home-news">
-    <div class="home-heading"><h2 id="news">News</h2></div>
-    <div class="news-panel">
-      <section class="news-scroll" id="news-items" aria-labelledby="news" tabindex="0">
-        {% include news-list.html items=site.data.news %}
-      </section>
-      <input type="range" class="news-position" aria-label="News scroll position" aria-controls="news-items" aria-orientation="vertical" min="0" max="100" value="0" hidden>
-    </div>
-    <script defer src="{{ '/assets/js/news-scroll.js' | relative_url }}"></script>
-  </div>
+{% assign news_limit = 6 %}
+{% if site.data.news.size > 0 %}
+<section class="home-section home-news" aria-labelledby="news">
+  <div class="home-heading"><h2 id="news">News</h2></div>
+  {% assign latest = site.data.news | slice: 0, news_limit %}
+  {% include news-list.html items=latest %}
+  {% if site.data.news.size > news_limit %}
+    {% assign earlier = site.data.news | slice: news_limit, site.data.news.size %}
+    <details class="earlier-news">
+      <summary>Earlier news</summary>
+      {% include news-list.html items=earlier %}
+    </details>
   {% endif %}
-</div>
+</section>
+{% endif %}
+
+<section class="home-section" id="recent-publications" aria-labelledby="recent-papers">
+  <div class="home-heading">
+    <h2 id="recent-papers">Recent publications</h2>
+    <a href="{{ '/publications/' | relative_url }}">All publications</a>
+  </div>
+  {% assign featured = site.data.publications | where: 'featured', true %}
+  {% if featured.size == 0 %}{% assign featured = site.data.publications %}{% endif %}
+  <div class="home-papers">
+    {% for pub in featured limit: 7 %}{% include publication.html pub=pub %}{% endfor %}
+    <p class="bibliography-key">* Corresponding author &nbsp;·&nbsp; † Equal contribution</p>
+  </div>
+</section>
 
 <section class="home-section home-group" aria-labelledby="research-group">
   <div class="home-heading"><h2 id="research-group">Research group</h2></div>

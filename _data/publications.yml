@@ -131,6 +131,8 @@
       url: "https://arxiv.org/abs/2606.09668"
     - label: OpenReview
       url: "https://openreview.net/forum?id=aaW5WlCQsj"
+    - label: Poster
+      url: "https://neurips.cc/virtual/2026/poster/151449"
 
 - title: "Learning weakly communicating average-reward CMDPs: strong duality and improved regret"
   authors: "Kihyun Yu, Beomhan Baek, Dabeen Lee*"
@@ -143,6 +145,8 @@
       url: "https://arxiv.org/abs/2605.11586"
     - label: OpenReview
       url: "https://openreview.net/forum?id=btbkA2Bbqu"
+    - label: Poster
+      url: "https://neurips.cc/virtual/2026/poster/151237"
 
 - title: "Logistic bandits with Õ(√dT) regret without context diversity assumptions"
   authors: "Seoungbin Bae, Dabeen Lee*"
@@ -155,6 +159,8 @@
       url: "https://arxiv.org/abs/2604.22161"
     - label: OpenReview
       url: "https://openreview.net/forum?id=TVCHVTTBhf"
+    - label: Poster
+      url: "https://neurips.cc/virtual/2026/poster/152383"
 
 - title: "Near-optimal primal-dual algorithm for learning linear mixture CMDPs with adversarial rewards"
   authors: "Kihyun Yu, Seoungbin Bae, Dabeen Lee*"

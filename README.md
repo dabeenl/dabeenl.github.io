@@ -63,9 +63,11 @@
 
 ## 뉴스 추가하기
 
+`_data/news.yml` 맨 위에 새 소식을 추가합니다. `month`에는 연월을 큰따옴표로 감싸고, `text`에는 마크다운으로 한 문단을 적습니다. 첫 6건은 바로 보이고 나머지는 **Earlier news**에서 펼칠 수 있습니다.
+
 ```yaml
-- label: ICML 2027
-  text: "*논문 제목* accepted. [링크 텍스트](https://...)도 됩니다."
+- month: "2026-12"
+  text: "Seven papers were accepted at [**ICLR 2027**](/publications/#published-papers)."
 ```
 
 ## 자주 하는 실수
