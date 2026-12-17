@@ -10,7 +10,6 @@
 #   links:    list of {label, url} in display order: published version, arXiv,
 #             OpenReview, then other resources. Include only available links.
 #             Local files are written as "/file.pdf" (they live at the repository root).
-#   featured: true  → shown under "Recent papers" on the Home page (first seven)
 #   conference: optional {venue, detail, links} for a conference version of a journal paper;
 #             it is shown on its own line under the journal line.
 #   awards:   optional list of {text, url, source}; each item is shown in bold on its own line
@@ -22,7 +21,6 @@
   type: conference
   venue: ICLR 2027
   detail: International Conference on Learning Representations
-  featured: true
   links:
     - label: arXiv
       url: "https://arxiv.org/abs/2609.37660"
@@ -33,7 +31,6 @@
   type: conference
   venue: ICLR 2027
   detail: International Conference on Learning Representations
-  featured: true
   links:
     - label: arXiv
       url: "https://arxiv.org/abs/2610.00927"
@@ -44,7 +41,6 @@
   type: conference
   venue: ICLR 2027
   detail: International Conference on Learning Representations
-  featured: true
   links:
     - label: arXiv
       url: "https://arxiv.org/abs/2609.39093"
@@ -55,7 +51,6 @@
   type: conference
   venue: ICLR 2027
   detail: International Conference on Learning Representations
-  featured: true
   links:
     - label: arXiv
       url: "https://arxiv.org/abs/2610.06006"
@@ -66,7 +61,6 @@
   type: conference
   venue: ICLR 2027
   detail: International Conference on Learning Representations
-  featured: true
   links:
     - label: arXiv
       url: "https://arxiv.org/abs/2602.02061"
@@ -77,7 +71,6 @@
   type: conference
   venue: ICLR 2027
   detail: International Conference on Learning Representations
-  featured: true
   links: []
 
 - title: "Solver-Label-Free Pretraining for In-Context Primal Solution Prediction in ILPs"
@@ -87,7 +80,6 @@
   type: conference
   venue: ICLR 2027
   detail: International Conference on Learning Representations
-  featured: true
   links: []
 
 - title: "Minimax optimal regret for causal logistic bandits with counterfactual fairness"
@@ -171,6 +163,8 @@
   links:
     - label: arXiv
       url: "https://arxiv.org/abs/2603.27884"
+    - label: Program
+      url: "https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_4.html#thbt2_01"
 
 - title: "Neural logistic bandits"
   authors: "Seoungbin Bae, Dabeen Lee*"

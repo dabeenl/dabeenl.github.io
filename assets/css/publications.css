@@ -1,4 +1,4 @@
-/* Citations appear in both the bibliography and the home page's recent papers. */
+/* Publication list and search controls. */
 .pub-list {
   display: flex;
   flex-direction: column;

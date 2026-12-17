@@ -55,19 +55,6 @@ layout: default
 </section>
 {% endif %}
 
-<section class="home-section" id="recent-publications" aria-labelledby="recent-papers">
-  <div class="home-heading">
-    <h2 id="recent-papers">Recent publications</h2>
-    <a href="{{ '/publications/' | relative_url }}">All publications</a>
-  </div>
-  {% assign featured = site.data.publications | where: 'featured', true %}
-  {% if featured.size == 0 %}{% assign featured = site.data.publications %}{% endif %}
-  <div class="home-papers">
-    {% for pub in featured limit: 7 %}{% include publication.html pub=pub %}{% endfor %}
-    <p class="bibliography-key">* Corresponding author &nbsp;·&nbsp; † Equal contribution</p>
-  </div>
-</section>
-
 <section class="home-section home-group" aria-labelledby="research-group">
   <div class="home-heading"><h2 id="research-group">Research group</h2></div>
   <h3><a href="{{ '/group/' | relative_url }}">{{ profile.lab_name | default: 'Research group' | escape }}</a></h3>

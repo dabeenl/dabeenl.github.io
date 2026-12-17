@@ -1,6 +1,6 @@
 # Newest first. Use a quoted YYYY-MM month and a single Markdown paragraph per item.
 - month: "2026-12"
-  text: "Seven papers were accepted at [**ICLR 2027**](/publications/#published-papers)."
+  text: "Seven papers were accepted at [**ICLR 2027**](/publications/#iclr-2027)."
 
 - month: "2026-11"
   text: "I gave talks at GIST, Yonsei University, and the fall meetings of KSIAM and the Korean AI Association."
@@ -9,28 +9,61 @@
   text: "SNU’s [Center for Foundations of Mathematical Algorithms and Security](https://fomas.kr/en/notices/2026-10-26-opening-ceremony-of-fomas-ehoi/) held its opening ceremony on October 26. I am a co-PI on its [2026–2033 NRF grant](/projects/#science-research-center)."
 
 - month: "2026-10"
+  text: "I was recognized as a [**Top Area Chair**](https://neurips.cc/Conferences/2026/ProgramCommittee#main-area-chair-top-ac:~:text=Dabeen%20Lee) at [**NeurIPS 2026**](/publications/#neurips-2026)."
+
+- month: "2026-10"
   text: "[Jaehyun Woo](/group/#member-jaehyun-woo) joined our group as a Ph.D. student in Mathematical Sciences at SNU."
 
 - month: "2026-10"
   text: "We posted three preprints on [scheduling](https://arxiv.org/abs/2610.06006), [adversarial linear CMDPs](https://arxiv.org/abs/2610.00927), and [counterfactual fairness](https://arxiv.org/abs/2610.01377)."
 
 - month: "2026-09"
-  text: "Three papers were accepted at **NeurIPS 2026**."
+  text: "Three papers were accepted at [**NeurIPS 2026**](/publications/#neurips-2026)."
+
+- month: "2026-09"
+  text: "[Jimin Chae](/group/#member-jimin-chae) and [Minsuk Yoo](/group/#member-minsuk-yoo) joined our group as Ph.D. students in Mathematical Sciences at SNU."
+
+- month: "2026-09"
+  text: "[Euro Kim](/group/#member-euro-kim) joined our group as an M.S. student in the Interdisciplinary Program in AI at SNU."
+
+- month: "2026-08"
+  text: "[Junyoung Son](/group/#member-junyoung-son) earned an M.S. in Industrial and Systems Engineering at KAIST."
 
 - month: "2026-07"
-  text: "Our paper on [learning linear mixture CMDPs](https://arxiv.org/abs/2603.27884) was accepted at **IEEE CDC 2026** for presentation on [December 17](https://css.paperplaza.net/conferences/conferences/CDC26/program/CDC26_ContentListWeb_4.html#thbt2_01)."
-
-- month: "2026-07"
-  text: "[Neural Logistic Bandits](https://proceedings.mlr.press/v306/bae26a.html), joint work with Seoungbin Bae, appeared in the proceedings of **ICML 2026**."
+  text: "One paper was accepted at [**IEEE CDC 2026**](/publications/#cdc-2026)."
 
 - month: "2026-06"
   text: "Kihyun Yu, Junehee Lee, and I posted a [preprint on constrained online convex optimization without Slater’s condition](https://arxiv.org/abs/2606.31480)."
+
+- month: "2026-06"
+  text: "[Junhyuk Huh](/group/#member-junhyuk-huh) joined our group for the summer as an undergraduate researcher from the University of Cambridge."
 
 - month: "2026-05"
   text: "I co-organized the first [KIAS Mathematical Optimization Workshop](https://www.math.snu.ac.kr/bbs/board.php?bo_table=Math_News&wr_id=2000) in Seoul."
 
 - month: "2026-04"
-  text: "Our papers on [queueing bandits](https://proceedings.iclr.cc/paper_files/paper/2026/hash/f95c8211a53b82de1f6750b8eb270dc2-Abstract-Conference.html) and [linear CMDPs](https://proceedings.iclr.cc/paper_files/paper/2026/hash/51f547584cd1fcb87114ea022822a60d-Abstract-Conference.html) appeared in the proceedings of **ICLR 2026**."
+  text: "One paper was accepted at [**ICML 2026**](/publications/#icml-2026)."
 
-- month: "2025-08"
-  text: "We presented our [work on safe reinforcement learning](https://rlj.org/papers/yu2025improved), published in the *Reinforcement Learning Journal*, at **RLC 2025** in Edmonton."
+- month: "2026-03"
+  text: "[Taewoong Eom](/group/#member-taewoong-eom) and [Jinwoo Kim](/group/#member-jinwoo-kim) joined our group as Ph.D. students in Mathematical Sciences at SNU."
+
+- month: "2026-03"
+  text: "I joined the Center for AI and Natural Sciences at the Korea Institute for Advanced Study (KIAS) as an affiliate professor."
+
+- month: "2026-01"
+  text: "Two papers were accepted at [**ICLR 2026**](/publications/#iclr-2026)."
+
+- month: "2026-01"
+  text: "[Wansoo Choi](/group/#member-wansoo-choi) joined our group as an undergraduate researcher while studying physics at SNU."
+
+- month: "2025-09"
+  text: "I moved from KAIST to [Seoul National University](https://en.snu.ac.kr) as an assistant professor in the [Department of Mathematical Sciences](https://www.math.snu.ac.kr)."
+
+- month: "2025-09"
+  text: "[Junehee Lee](/group/#member-junehee-lee) and [Juhyeok Choi](/group/#member-juhyeok-choi) joined our group as Ph.D. students in Mathematical Sciences at SNU."
+
+- month: "2025-09"
+  text: "[Beomhan Baek](/group/#member-beomhan-baek) joined our group as an undergraduate researcher while studying Mathematical Sciences at SNU."
+
+- month: "2025-05"
+  text: "One paper was accepted at [**RLC 2025**](/publications/#rlc-2025)."

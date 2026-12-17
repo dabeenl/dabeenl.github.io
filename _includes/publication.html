@@ -9,7 +9,7 @@
   {%- capture tag -%}<span class="member">{{ name }}</span>{%- endcapture -%}
   {%- assign authors = authors | replace: name, tag -%}
 {%- endfor -%}
-<article class="pub{% if include.num %} pub-numbered{% endif %}" data-type="{{ pub.type }}" data-year="{{ pub.year }}"{% if pub.conference %} data-conference="true"{% endif %}>
+<article class="pub{% if include.num %} pub-numbered{% endif %}"{% if include.anchor %} id="{{ include.anchor | escape }}"{% endif %} data-type="{{ pub.type }}" data-year="{{ pub.year }}"{% if pub.conference %} data-conference="true"{% endif %}>
   {% if include.num %}<span class="pub-num">{{ include.num }}.</span>{% endif %}
   <div class="pub-body">
     <h3 class="pub-title">{{ pub.title | escape }}</h3>

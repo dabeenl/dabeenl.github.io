@@ -56,9 +56,19 @@ description: "Papers and preprints by Dabeen Lee on optimization, online learnin
     <section class="pub-section" aria-labelledby="published-papers">
       <h2 id="published-papers">Journal articles and conference papers</h2>
       <div class="pub-list">
+        {% comment %}News links to the first paper at each conference, independent of numbering.{% endcomment %}
+        {% assign linked_venues = '' | split: ',' %}
         {% for pub in papers %}
           {% assign n = papers.size | minus: forloop.index0 %}
-          {% include publication.html pub=pub num=n %}
+          {% assign anchor = nil %}
+          {% if pub.type == 'conference' or pub.conference %}
+            {% assign venue = pub.conference.venue | default: pub.venue | slugify %}
+            {% unless linked_venues contains venue %}
+              {% assign anchor = venue %}
+              {% assign linked_venues = linked_venues | push: venue %}
+            {% endunless %}
+          {% endif %}
+          {% include publication.html pub=pub num=n anchor=anchor %}
         {% endfor %}
       </div>
     </section>

@@ -40,7 +40,6 @@
 ```
 
 - `authors`의 이름이 `members.yml`이나 `alumni.yml`에 있으면 자동으로 밑줄이 그어집니다. `*`는 교신저자, `(α–β)`는 알파벳 순 표시로 그대로 적습니다.
-- `featured: true`를 추가하면 홈 화면 "Recent publications"에 보입니다(앞에서부터 7편).
 - 첫 번째 링크가 제목 링크로 쓰입니다.
 - 논문으로 받은 상은 `awards:` 목록에 `text`(필수), `url`·`source`(선택)를 적으면 논문 아래에 한 줄씩 굵게 표시되고, `url`이 있으면 옆에 작은 링크가 붙습니다.
 - `type: preprint`인 항목은 연도와 상관없이 맨 위 "Preprints" 묶음에 모입니다(`year`는 그대로 적어 두세요).
@@ -67,8 +66,10 @@
 
 ```yaml
 - month: "2026-12"
-  text: "Seven papers were accepted at [**ICLR 2027**](/publications/#published-papers)."
+  text: "Seven papers were accepted at [**ICLR 2027**](/publications/#iclr-2027)."
 ```
+
+학회명은 논문 목록에서 해당 학회의 첫 논문으로 연결합니다. 예를 들어 `venue: NeurIPS 2026`이면 `/publications/#neurips-2026`을 씁니다. 저널 논문에 학회판이 있으면 `conference.venue` 값을 사용합니다.
 
 ## 자주 하는 실수
 

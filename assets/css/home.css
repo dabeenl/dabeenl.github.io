@@ -245,15 +245,6 @@
 .earlier-news summary:hover { text-decoration: underline; text-underline-offset: .2em; }
 .earlier-news .home-updates { margin-top: .6rem; }
 
-.home-papers .pub {
-  padding: 0.95rem 0;
-  border-top: 0;
-  border-bottom: 1px solid var(--rule);
-}
-
-.home-papers .pub:first-child { padding-top: 0; }
-.home-papers .pub:last-child { border-bottom: 0; }
-
 .home-group { padding-bottom: 0; }
 .home-group h3 { margin-bottom: 0.65rem; font-size: 1.25rem; }
 .home-group p + h3 { margin-top: 1.45rem; }

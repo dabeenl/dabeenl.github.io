@@ -47,7 +47,7 @@ description: "The Optimization and Algorithms Lab: students and alumni of Dabeen
   <h2 id="alumni">Alumni <span class="count">{{ site.data.alumni.size }}</span></h2>
   <div class="alumni-grid">
   {% for a in site.data.alumni %}
-    <div class="alumni-row">
+    <div class="alumni-row" id="member-{{ a.name | slugify }}">
       <div class="alumni-text">
         {% if a.homepage and a.homepage != "" %}<a class="alumni-name" href="{{ a.homepage }}">{{ a.name }}</a>{% else %}<span class="alumni-name">{{ a.name }}</span>{% endif %}
         <span class="muted">{{ a.role }}, {{ a.affiliation }}, {{ a.years }}</span>
