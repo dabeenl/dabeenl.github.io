@@ -1,8 +1,8 @@
 # Publications, newest first. Each entry:
 #   title:    put it in "double quotes" (titles often contain colons or apostrophes)
 #   authors:  one string, exactly as it should print. "*" marks the corresponding author,
-#             "(α–β)" marks alphabetical order. Group members and alumni (from members.yml
-#             and alumni.yml) are underlined automatically.
+#             "†" marks equal contribution, and "(α–β)" marks alphabetical order.
+#             Group members and alumni are underlined automatically.
 #   year:     used to group the Publications page
 #   type:     preprint | conference | journal   (drives the chip and the filter buttons)
 #   venue:    short bold name, e.g. "ICML 2026" or "Mathematical Programming"
@@ -39,7 +39,7 @@
       url: "https://arxiv.org/abs/2610.00927"
 
 - title: "Learning infinite-horizon average-reward CMDPs via state augmentation"
-  authors: "Kihyun Yu, Seoungbin Bae, Dabeen Lee*"
+  authors: "Kihyun Yu†, Seoungbin Bae†, Dabeen Lee*"
   year: 2027
   type: conference
   venue: ICLR 2027
@@ -72,7 +72,7 @@
       url: "https://arxiv.org/abs/2602.02061"
 
 - title: "Improved Dimension Dependence for Logistic Bandits via Secant Estimation"
-  authors: "Seoungbin Bae, Dabeen Lee"
+  authors: "Seoungbin Bae, Dabeen Lee*"
   year: 2027
   type: conference
   venue: ICLR 2027

@@ -49,6 +49,7 @@ layout: default
     {% if featured.size == 0 %}{% assign featured = site.data.publications %}{% endif %}
     <div class="home-papers">
       {% for pub in featured limit: 7 %}{% include publication.html pub=pub %}{% endfor %}
+      <p class="bibliography-key">* Corresponding author &nbsp;·&nbsp; † Equal contribution</p>
     </div>
   </section>
   {% if site.data.news.size > 0 %}
