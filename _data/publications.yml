@@ -65,7 +65,7 @@
     - label: arXiv
       url: "https://arxiv.org/abs/2602.02061"
 
-- title: "Improved Dimension Dependence for Logistic Bandits via Secant Estimation"
+- title: "Improved dimension dependence for logistic bandits via secant estimation"
   authors: "Seoungbin Bae, Dabeen Lee*"
   year: 2027
   type: conference
@@ -73,7 +73,7 @@
   detail: International Conference on Learning Representations
   links: []
 
-- title: "Solver-Label-Free Pretraining for In-Context Primal Solution Prediction in ILPs"
+- title: "Solver-label-free pretraining for in-context primal solution prediction in ILPs"
   authors: "Sehun Lim, Inhyeok Jeong, Jinwoo Kim, Yoonjun Song, Jinsung Jeon, Dabeen Lee, Moontae Lee, Noseong Park"
   underline_authors: ["Dabeen Lee"]
   year: 2027
