@@ -16,6 +16,67 @@
 <link rel="icon" href="{{ '/assets/img/favicon-32.png' | relative_url }}" type="image/png" sizes="32x32">
 <link rel="icon" href="{{ '/assets/img/favicon-192.png' | relative_url }}" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon.png' | relative_url }}">
+<script>
+(function () {
+  var key = 'dabeen-theme';
+  var root = document.documentElement;
+  var mode;
+  var timer;
+
+  function readPreference() {
+    try { return localStorage.getItem(key); } catch (error) { return mode; }
+  }
+
+  function refreshTheme() {
+    clearTimeout(timer);
+    var theme = mode;
+    if (mode === 'auto') {
+      var now = new Date();
+      var hour = now.getHours();
+      theme = hour < 7 || hour >= 19 ? 'dark' : 'light';
+      // Recheck on the next minute even if the clock or time zone changes.
+      if (!document.hidden) {
+        timer = setTimeout(refreshTheme, 60000 - now.getTime() % 60000);
+      }
+    }
+
+    // With no override, CSS follows the device even while the page is open.
+    if (theme === 'system') root.removeAttribute('data-theme');
+    else if (root.getAttribute('data-theme') !== theme) root.setAttribute('data-theme', theme);
+  }
+
+  function apply(value) {
+    mode = value === 'light' || value === 'dark' || value === 'system' ? value : 'auto';
+    refreshTheme();
+    var control = document.getElementById('site-theme');
+    if (control) control.value = mode;
+  }
+
+  apply(readPreference());
+  document.addEventListener('visibilitychange', refreshTheme);
+  window.addEventListener('focus', refreshTheme);
+  window.addEventListener('pageshow', function (event) {
+    if (event.persisted) apply(readPreference());
+    else refreshTheme();
+  });
+  window.addEventListener('storage', function (event) {
+    if (event.key === key || event.key === null) apply(readPreference());
+  });
+  document.addEventListener('DOMContentLoaded', function () {
+    var control = document.getElementById('site-theme');
+    if (!control) return;
+    control.value = mode;
+    control.addEventListener('change', function () {
+      apply(control.value);
+      try {
+        if (mode === 'auto') localStorage.removeItem(key);
+        else localStorage.setItem(key, mode);
+      } catch (error) { /* The choice still applies on this page. */ }
+    });
+    control.parentElement.setAttribute('data-ready', '');
+  });
+})();
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -29,68 +90,4 @@
 {% if page.url == '/projects/' %}
 <link rel="stylesheet" href="{{ '/assets/css/projects.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 {% endif %}
-<link id="dark-theme" rel="stylesheet" href="{{ '/assets/css/dark.css' | relative_url }}?v={{ site.time | date: '%s' }}" media="screen and (prefers-color-scheme: dark)">
-<script>
-(function () {
-  var key = 'dabeen-theme';
-  var sheet = document.getElementById('dark-theme');
-  var mode;
-  var timer;
-
-  function readPreference() {
-    try { return localStorage.getItem(key); } catch (error) { return null; }
-  }
-
-  function refreshTheme() {
-    clearTimeout(timer);
-    var dark = mode === 'dark';
-    if (mode === 'auto') {
-      // Use the visitor's local clock, including daylight saving changes.
-      var now = new Date();
-      var hour = now.getHours();
-      dark = hour < 7 || hour >= 19;
-      var next = new Date(now);
-      if (hour >= 19) next.setDate(next.getDate() + 1);
-      next.setHours(dark ? 7 : 19, 0, 0, 0);
-      timer = setTimeout(refreshTheme, next - now);
-    }
-    var media = dark ? 'screen' : 'not all';
-    if (sheet.media !== media) sheet.media = media;
-  }
-
-  function apply(value) {
-    mode = value === 'light' || value === 'dark' ? value : 'auto';
-    refreshTheme();
-    var control = document.getElementById('site-theme');
-    if (control) control.value = mode;
-  }
-
-  apply(readPreference());
-  document.addEventListener('DOMContentLoaded', function () {
-    var control = document.getElementById('site-theme');
-    if (!control) return;
-    control.value = mode;
-    control.title = 'Auto uses local time (light from 7 AM to 7 PM)';
-    control.addEventListener('change', function () {
-      apply(control.value);
-      try {
-        if (mode === 'auto') localStorage.removeItem(key);
-        else localStorage.setItem(key, mode);
-      } catch (error) { /* The choice still applies on this page. */ }
-    });
-    control.parentElement.setAttribute('data-ready', '');
-    document.addEventListener('visibilitychange', function () {
-      if (!document.hidden && mode === 'auto') refreshTheme();
-    });
-    window.addEventListener('focus', function () {
-      if (mode === 'auto') refreshTheme();
-    });
-    window.addEventListener('storage', function (event) {
-      if (event.key === key || event.key === null) apply(readPreference());
-    });
-    window.addEventListener('pageshow', function (event) {
-      if (event.persisted) apply(readPreference());
-    });
-  });
-})();
-</script>
+<link rel="stylesheet" href="{{ '/assets/css/dark.css' | relative_url }}?v={{ site.time | date: '%s' }}" media="screen">

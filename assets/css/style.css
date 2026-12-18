@@ -109,6 +109,7 @@ html { scroll-padding-top: 96px; }
   width: 2.75rem;
   height: 2.75rem;
   flex: none;
+  overflow: hidden;
   border-radius: 50%;
   color: var(--muted);
   visibility: hidden;
@@ -126,6 +127,7 @@ html { scroll-padding-top: 96px; }
   position: absolute;
   inset: 0;
   width: 100%;
+  min-width: 0;
   height: 100%;
   opacity: 0;
   cursor: pointer;
