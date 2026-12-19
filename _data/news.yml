@@ -17,6 +17,9 @@
 - month: "2026-10"
   text: "We posted three preprints on [scheduling](https://arxiv.org/abs/2610.06006), [adversarial linear CMDPs](https://arxiv.org/abs/2610.00927), and [counterfactual fairness](https://arxiv.org/abs/2610.01377)."
 
+- month: "2026-10"
+  text: "I gave talks at the Korean Mathematical Society Fall Meeting, the Combinatorics Workshop, and the Joint Fudan–SNU Workshop in Shanghai. I also spoke at POSTECH’s Learning Theory Workshop and CALOP’s eat & LEARN Seminar."
+
 - month: "2026-09"
   text: "Three papers were accepted at [**NeurIPS 2026**](/publications/#neurips-2026)."
 
@@ -38,6 +41,9 @@
 - month: "2026-06"
   text: "[Junhyuk Huh](/group/#member-junhyuk-huh) joined our group for the summer as an undergraduate researcher from the University of Cambridge."
 
+- month: "2026-06"
+  text: "I gave talks at the Mathematics × AI workshop in Seoul, Oktay Fest, and the SIAM Conference on Optimization in Edinburgh."
+
 - month: "2026-05"
   text: "I co-organized the first [KIAS Mathematical Optimization Workshop](https://www.math.snu.ac.kr/bbs/board.php?bo_table=Math_News&wr_id=2000) in Seoul."
 
@@ -56,6 +62,12 @@
 - month: "2026-01"
   text: "[Wansoo Choi](/group/#member-wansoo-choi) joined our group as an undergraduate researcher while studying physics at SNU."
 
+- month: "2026-01"
+  text: "I gave talks at CALOP’s Winter Lecture Series at POSTECH and the Combinatorics Seminar at University College London."
+
+- month: "2025-10"
+  text: "I spoke about function approximation for infinite-horizon reinforcement learning at the Korean Mathematical Society Annual Meeting in Seoul."
+
 - month: "2025-09"
   text: "I moved from KAIST to [Seoul National University](https://en.snu.ac.kr) as an assistant professor in the [Department of Mathematical Sciences](https://www.math.snu.ac.kr)."
 
@@ -65,5 +77,137 @@
 - month: "2025-09"
   text: "[Beomhan Baek](/group/#member-beomhan-baek) joined our group as an undergraduate researcher while studying Mathematical Sciences at SNU."
 
+- month: "2025-09"
+  text: "I gave a talk on contextual bandits and reinforcement learning at the SNU Mathematics Colloquium."
+
+- month: "2025-08"
+  text: "I presented work on Boolean polynomials and binary matroids at the Combinatorics Workshop in Daejeon."
+
 - month: "2025-05"
   text: "One paper was accepted at [**RLC 2025**](/publications/#rlc-2025)."
+
+- month: "2025-04"
+  text: "I gave a talk on algorithms, combinatorics, and optimization at the KAIST Undergraduate Math Colloquium."
+
+- month: "2025-02"
+  text: "I spoke about reinforcement learning with function approximation at the University of Sydney Business School’s Business Analytics Seminar."
+
+- month: "2025-01"
+  text: "I gave an introduction to modern combinatorial optimization as part of CALOP’s Winter Lecture Series at POSTECH."
+
+- month: "2024-12"
+  text: "I gave a talk on ideal multipartite uniform clutters at the Mixed Integer Programming International Workshop at IIT Bombay."
+
+- month: "2024-08"
+  text: "I gave a talk on regret bounds for reinforcement learning in Markov decision processes at the SNU Applied Mathematics Seminar."
+
+- month: "2024-06"
+  text: "I spoke at the first Korean AI Theory Community Workshop on bandits in Seoul. I also gave two talks at the VIASM Summer School in Hanoi, on submodular maximization and reinforcement learning."
+
+- month: "2023-10"
+  text: "I presented work on projection-free online convex optimization with stochastic constraints at the INFORMS Annual Meeting in Phoenix."
+
+- month: "2023-08"
+  text: "I spoke about constrained reinforcement learning at the Optimization and Machine Learning Workshop at UNIST and about ideal multipartite uniform clutters at the IBS Discrete Math Seminar."
+
+- month: "2023-06"
+  text: "I presented work on scheduling jobs with stochastic holding costs at the SIAM Conference on Optimization in Seattle."
+
+- month: "2023-05"
+  text: "I spoke about robust submodular maximization at the 20th Mixed Integer Programming Workshop in Los Angeles."
+
+- month: "2023-03"
+  text: "I spoke about optimization in business analytics at Gurobi Days Korea and about submodular maximization at the Korea–Taiwan–Vietnam Joint Seminar in Combinatorics and Analysis."
+
+- month: "2022-10"
+  text: "I spoke about nonsmooth and Hölder-smooth submodular optimization at the KAIST Mathematical Sciences Colloquium."
+
+- month: "2022-05"
+  text: "I gave a talk on distributionally robust optimization under Wasserstein ambiguity at IBM Research’s Neuro-Symbolic AI Seminar."
+
+- month: "2021-12"
+  text: "I presented work on scheduling jobs with stochastic holding costs at NeurIPS 2021."
+
+- month: "2021-10"
+  text: "I spoke about the convex hulls of conic mixed-binary sets at the INFORMS Annual Meeting in Anaheim."
+
+- month: "2021-09"
+  text: "I gave talks on chance-constrained optimization at Sungkyunkwan University’s SME Seminar and the IBS Discrete Math Seminar."
+
+- month: "2021-08"
+  text: "I spoke about chance-constrained programs at IFORS 2021 and about test score algorithms at the University of Sydney Business School’s Business Analytics Seminar."
+
+- month: "2021-07"
+  text: "I spoke about conic mixed-binary sets at the SIAM Conference on Optimization and about discrete optimization at the KAIST ISysE Seminar."
+
+- month: "2021-04"
+  text: "I spoke about data-driven chance-constrained optimization at the KAIST ISysE Seminar and at Rookies Pitch in SNU’s Department of Mathematical Sciences."
+
+- month: "2021-01"
+  text: "I gave a seminar on data-driven optimization in the Department of Applied Mathematics and Statistics at Johns Hopkins University."
+
+- month: "2020-12"
+  text: "I spoke about the τ = 2 conjecture and multipartite clutters at the virtual graph theory and combinatorics seminar in Rhône-Alpes and Auvergne."
+
+- month: "2020-11"
+  text: "I presented work on distributionally robust chance-constrained programs under Wasserstein ambiguity at the INFORMS Annual Meeting."
+
+- month: "2020-10"
+  text: "I gave a talk on test score algorithms for stochastic submodular maximization at the SUNY Korea Computer Science Colloquium."
+
+- month: "2020-07"
+  text: "I spoke about distributionally robust chance-constrained programs at POSTECH’s IME Special Seminar."
+
+- month: "2020-06"
+  text: "I presented a generalization of the Chvátal–Gomory closure at the International Conference on Integer Programming and Combinatorial Optimization (IPCO 2020)."
+
+- month: "2020-03"
+  text: "I gave a talk on a generalization of the Chvátal–Gomory closure at the IBS Discrete Math Seminar."
+
+- month: "2019-12"
+  text: "I spoke about linear programs with probabilistic constraints and binary mixing sets at the KAIST Winter ISysE Symposium."
+
+- month: "2019-11"
+  text: "I presented work on joint chance-constrained programs and mixing sets at the KSIAM Annual Meeting in Yeosu."
+
+- month: "2019-10"
+  text: "I gave two talks at the INFORMS Annual Meeting in Seattle. I spoke about joint chance-constrained programs and presented work on Chvátal rank in an award seminar."
+
+- month: "2019-08"
+  text: "I spoke about Chvátal rank in integer programming at the Combinatorics Workshop in Incheon."
+
+- month: "2019-07"
+  text: "I gave a talk on the integrality of set covering polyhedra and clutter minors at the IBS/KAIST Joint Discrete Math Seminar."
+
+- month: "2019-06"
+  text: "I spoke about Chvátal–Gomory cuts and their generalizations at IBM Research’s Operations Research Seminar in Yorktown."
+
+- month: "2018-12"
+  text: "I gave a talk on geometric and combinatorial perspectives on complexity in integer programming at the KAIST ISysE Seminar."
+
+- month: "2018-10"
+  text: "I spoke about primal and dual integrality in set covering at the Cargèse Workshop on Combinatorial Optimization in Corsica."
+
+- month: "2018-07"
+  text: "I spoke about extended odd holes at the International Symposium on Mathematical Programming in Bordeaux and about set covering polyhedra at IBM Research’s Operations Research Seminar in Yorktown."
+
+- month: "2018-03"
+  text: "I presented work on generalized Chvátal–Gomory closures at the INFORMS Optimization Society Conference in Denver."
+
+- month: "2018-01"
+  text: "I gave a talk on generalized Chvátal–Gomory closures for integer programs with variable bounds at the Aussois Combinatorial Optimization Workshop."
+
+- month: "2017-03"
+  text: "I spoke about rational polytopes of Chvátal rank one at the University of Waterloo’s Optimization Seminar."
+
+- month: "2017-01"
+  text: "I gave a talk on rational polytopes of Chvátal rank one at the Aussois Combinatorial Optimization Workshop."
+
+- month: "2016-11"
+  text: "I presented work on rational polytopes of Chvátal rank one at the INFORMS Annual Meeting in Nashville."
+
+- month: "2016-08"
+  text: "I spoke about polytopes in the unit cube with small Chvátal rank at the MOPTA conference in Bethlehem, Pennsylvania."
+
+- month: "2016-06"
+  text: "I presented work on polytopes in the unit cube with small Chvátal rank at the International Conference on Integer Programming and Combinatorial Optimization (IPCO 2016) in Liège."
